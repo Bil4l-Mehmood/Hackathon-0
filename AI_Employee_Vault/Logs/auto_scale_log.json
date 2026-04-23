@@ -1,0 +1,27 @@
+[
+  {
+    "action": "pause_non_critical",
+    "timestamp": "2026-04-05T18:02:16.232162",
+    "metrics": {
+      "queue_size": 9,
+      "pending_size": 3,
+      "approved_size": 18,
+      "done_size": 3,
+      "cpu_percent": 20.5,
+      "memory_percent": 91.9,
+      "disk_percent": 94.3,
+      "error_rate": 0.0,
+      "processing_rate_per_hour": 0,
+      "timestamp": "2026-04-05T18:02:16.232096"
+    },
+    "changes": [
+      {
+        "paused_watchers": [
+          "linkedin_watcher",
+          "facebook_watcher",
+          "twitter_watcher"
+        ]
+      }
+    ]
+  }
+]

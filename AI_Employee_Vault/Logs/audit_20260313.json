@@ -1,0 +1,4584 @@
+[
+  {
+    "timestamp": "2026-03-13T06:51:13.775362",
+    "action_type": "process",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Needs_Actions",
+    "parameters": {
+      "directory": "Needs_Actions"
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.777464",
+    "action_type": "scan",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Needs_Actions",
+    "parameters": {
+      "file_count": 10
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.779009",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "facebook_test_sales_lead.md",
+    "parameters": {
+      "domain": "business",
+      "source": "whatsapp",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.780674",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "facebook_test_sales_lead.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_whatsapp_20260313_065113.md"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.781732",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "FILE_content.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "unknown",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.783928",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "FILE_content.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_065113.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.786248",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "FILE_content_metadata.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "facebook",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.788041",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "FILE_content_metadata.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_065113.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.790079",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "FILE_TEST_FILE.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "unknown",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.791652",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "FILE_TEST_FILE.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_065113.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.798727",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "FILE_TEST_FILE_metadata.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "facebook",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.800268",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "FILE_TEST_FILE_metadata.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_065113.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.802767",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "domain": "personal",
+      "source": "gmail",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.804433",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_065113.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.805935",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "domain": "personal",
+      "source": "gmail",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.807386",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_065113.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.810298",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "poster.md",
+    "parameters": {
+      "domain": "business",
+      "source": "linkedin",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.811836",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "poster.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_065113.md"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.813072",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "TEST_FILE.txt",
+    "parameters": {
+      "domain": "personal",
+      "source": "unknown",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.814723",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "TEST_FILE.txt",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_065113.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.816318",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "twitter_dm_test_sales.md",
+    "parameters": {
+      "domain": "business",
+      "source": "linkedin",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.817913",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "twitter_dm_test_sales.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_065113.md"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:13.818966",
+    "action_type": "process",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_065113",
+    "target": "process",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "items_processed": 10,
+      "personal_count": 7,
+      "business_count": 3,
+      "error_count": 0,
+      "duration_seconds": 0.04
+    }
+  },
+  {
+    "timestamp": "2026-03-13T06:51:24.158314",
+    "action_type": "generate_briefing",
+    "actor": "weekly_audit_briefer",
+    "session_id": "weekly_audit_briefer_20260313_065124",
+    "target": "CEO_Briefing",
+    "parameters": {
+      "week": 11
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T06:51:24.183913",
+    "action_type": "generate_briefing",
+    "actor": "weekly_audit_briefer",
+    "session_id": "weekly_audit_briefer_20260313_065124",
+    "target": "generate_briefing",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "output_file": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Briefings\\ceo_briefing_20260313.md",
+      "duration_seconds": 0.03
+    }
+  },
+  {
+    "timestamp": "2026-03-13T07:03:15.103826",
+    "action_type": "execute_multi_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070315",
+    "target": "Process multi-step task in Needs_Action",
+    "parameters": {
+      "max_iterations": 5
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.186627",
+    "action_type": "execute_multi_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070325",
+    "target": "Process multi-step task in Needs_Action",
+    "parameters": {
+      "max_iterations": 5
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.195313",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070325",
+    "target": "scan",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ]
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.197498",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070325",
+    "target": "scan",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "failed",
+    "details": {
+      "error_type": "TypeError",
+      "error_message": "AuditLogger.log() got an unexpected keyword argument 'actor'"
+    }
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.701281",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070325",
+    "target": "classify",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ],
+        "scan_results": [
+          "facebook_test_sales_lead.md",
+          "FILE_content.md",
+          "FILE_content_metadata.md",
+          "FILE_TEST_FILE.md",
+          "FILE_TEST_FILE_metadata.md",
+          "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+          "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+          "poster.md",
+          "twitter_dm_test_sales.md"
+        ],
+        "items_to_process": 9
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.710371",
+    "action_type": "process",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Needs_Actions",
+    "parameters": {
+      "directory": "Needs_Actions"
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.713036",
+    "action_type": "scan",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Needs_Actions",
+    "parameters": {
+      "file_count": 10
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.715530",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "facebook_test_sales_lead.md",
+    "parameters": {
+      "domain": "business",
+      "source": "whatsapp",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.718859",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "facebook_test_sales_lead.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_whatsapp_20260313_070325.md"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.721154",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "FILE_content.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "unknown",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.724072",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "FILE_content.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070325.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.726367",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "FILE_content_metadata.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "facebook",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.729305",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "FILE_content_metadata.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070325.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.732199",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "FILE_TEST_FILE.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "unknown",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.735055",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "FILE_TEST_FILE.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070325.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.737406",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "FILE_TEST_FILE_metadata.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "facebook",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.740307",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "FILE_TEST_FILE_metadata.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070325.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.742942",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "domain": "personal",
+      "source": "gmail",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.746039",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070325.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.748723",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "domain": "personal",
+      "source": "gmail",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.751987",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070325.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.755537",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "poster.md",
+    "parameters": {
+      "domain": "business",
+      "source": "linkedin",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.759094",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "poster.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070325.md"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.761523",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "TEST_FILE.txt",
+    "parameters": {
+      "domain": "personal",
+      "source": "unknown",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.766366",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "TEST_FILE.txt",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070325.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.769441",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "twitter_dm_test_sales.md",
+    "parameters": {
+      "domain": "business",
+      "source": "linkedin",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.772510",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "twitter_dm_test_sales.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070325.md"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:25.775063",
+    "action_type": "process",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070325",
+    "target": "process",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "items_processed": 10,
+      "personal_count": 7,
+      "business_count": 3,
+      "error_count": 0,
+      "duration_seconds": 0.06
+    }
+  },
+  {
+    "timestamp": "2026-03-13T07:03:26.278731",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070325",
+    "target": "route",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ],
+        "scan_results": [
+          "facebook_test_sales_lead.md",
+          "FILE_content.md",
+          "FILE_content_metadata.md",
+          "FILE_TEST_FILE.md",
+          "FILE_TEST_FILE_metadata.md",
+          "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+          "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+          "poster.md",
+          "twitter_dm_test_sales.md"
+        ],
+        "items_to_process": 9,
+        "classification_results": [
+          {
+            "time": "07:03:25",
+            "original": "facebook_test_sales_lead.md",
+            "domain": "business",
+            "source": "whatsapp",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_whatsapp_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "FILE_content.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "FILE_content_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "FILE_TEST_FILE.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "FILE_TEST_FILE_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "poster.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "TEST_FILE.txt",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "twitter_dm_test_sales.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070325.md"
+          }
+        ],
+        "personal_count": 7,
+        "business_count": 3
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:26.281601",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070325",
+    "target": "route",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "failed",
+    "details": {
+      "error_type": "TypeError",
+      "error_message": "AuditLogger.log() got an unexpected keyword argument 'actor'"
+    }
+  },
+  {
+    "timestamp": "2026-03-13T07:03:26.785745",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070325",
+    "target": "generate_summary",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ],
+        "scan_results": [
+          "facebook_test_sales_lead.md",
+          "FILE_content.md",
+          "FILE_content_metadata.md",
+          "FILE_TEST_FILE.md",
+          "FILE_TEST_FILE_metadata.md",
+          "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+          "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+          "poster.md",
+          "twitter_dm_test_sales.md"
+        ],
+        "items_to_process": 9,
+        "classification_results": [
+          {
+            "time": "07:03:25",
+            "original": "facebook_test_sales_lead.md",
+            "domain": "business",
+            "source": "whatsapp",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_whatsapp_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "FILE_content.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "FILE_content_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "FILE_TEST_FILE.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "FILE_TEST_FILE_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "poster.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "TEST_FILE.txt",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "twitter_dm_test_sales.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070325.md"
+          }
+        ],
+        "personal_count": 7,
+        "business_count": 3,
+        "hitl_count": 7,
+        "auto_routed_count": 3
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:27.292942",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070325",
+    "target": "generate_draft",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ],
+        "scan_results": [
+          "facebook_test_sales_lead.md",
+          "FILE_content.md",
+          "FILE_content_metadata.md",
+          "FILE_TEST_FILE.md",
+          "FILE_TEST_FILE_metadata.md",
+          "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+          "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+          "poster.md",
+          "twitter_dm_test_sales.md"
+        ],
+        "items_to_process": 9,
+        "classification_results": [
+          {
+            "time": "07:03:25",
+            "original": "facebook_test_sales_lead.md",
+            "domain": "business",
+            "source": "whatsapp",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_whatsapp_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "FILE_content.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "FILE_content_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "FILE_TEST_FILE.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "FILE_TEST_FILE_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "poster.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "TEST_FILE.txt",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070325.md"
+          },
+          {
+            "time": "07:03:25",
+            "original": "twitter_dm_test_sales.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070325.md"
+          }
+        ],
+        "personal_count": 7,
+        "business_count": 3,
+        "hitl_count": 7,
+        "auto_routed_count": 3,
+        "summary_results": [
+          {
+            "time": "07:03:26",
+            "platform": "facebook",
+            "sender": "John Smith",
+            "lead_type": "urgent",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\facebook_draft_20260313_070326.md",
+            "original_file": "facebook_test_sales_lead.md"
+          }
+        ]
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:03:27.798547",
+    "action_type": "execute_multi_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070325",
+    "target": "execute_multi_step",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "max_iterations",
+    "details": {
+      "iterations": 5,
+      "duration_seconds": 2.61,
+      "items_processed": 10,
+      "items_completed": 0
+    }
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.152302",
+    "action_type": "execute_multi_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "Process multi-step task in Needs_Action",
+    "parameters": {
+      "max_iterations": 15
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.165970",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "scan",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ]
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.177717",
+    "action_type": "scan",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Needs_Actions",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "items_found": 9
+    }
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.682922",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "classify",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ],
+        "scan_results": [
+          "facebook_test_sales_lead.md",
+          "FILE_content.md",
+          "FILE_content_metadata.md",
+          "FILE_TEST_FILE.md",
+          "FILE_TEST_FILE_metadata.md",
+          "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+          "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+          "poster.md",
+          "twitter_dm_test_sales.md"
+        ],
+        "items_to_process": 9
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.690602",
+    "action_type": "process",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Needs_Actions",
+    "parameters": {
+      "directory": "Needs_Actions"
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.700618",
+    "action_type": "scan",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Needs_Actions",
+    "parameters": {
+      "file_count": 10
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.708321",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "facebook_test_sales_lead.md",
+    "parameters": {
+      "domain": "business",
+      "source": "whatsapp",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.714069",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "facebook_test_sales_lead.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_whatsapp_20260313_070426.md"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.720669",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "FILE_content.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "unknown",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.727240",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "FILE_content.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.735583",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "FILE_content_metadata.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "facebook",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.746915",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "FILE_content_metadata.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.755423",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "FILE_TEST_FILE.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "unknown",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.760943",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "FILE_TEST_FILE.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.765138",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "FILE_TEST_FILE_metadata.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "facebook",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.772960",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "FILE_TEST_FILE_metadata.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.777490",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "domain": "personal",
+      "source": "gmail",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.782713",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.787907",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "domain": "personal",
+      "source": "gmail",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.797837",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.803497",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "poster.md",
+    "parameters": {
+      "domain": "business",
+      "source": "linkedin",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.809343",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "poster.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.814666",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "TEST_FILE.txt",
+    "parameters": {
+      "domain": "personal",
+      "source": "unknown",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.823963",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "TEST_FILE.txt",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.831749",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "twitter_dm_test_sales.md",
+    "parameters": {
+      "domain": "business",
+      "source": "linkedin",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.837518",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "twitter_dm_test_sales.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.842450",
+    "action_type": "process",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "process",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "items_processed": 10,
+      "personal_count": 7,
+      "business_count": 3,
+      "error_count": 0,
+      "duration_seconds": 0.15
+    }
+  },
+  {
+    "timestamp": "2026-03-13T07:04:26.849065",
+    "action_type": "classify",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "Needs_Actions",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "personal": 7,
+      "business": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-13T07:04:27.355694",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "route",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ],
+        "scan_results": [
+          "facebook_test_sales_lead.md",
+          "FILE_content.md",
+          "FILE_content_metadata.md",
+          "FILE_TEST_FILE.md",
+          "FILE_TEST_FILE_metadata.md",
+          "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+          "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+          "poster.md",
+          "twitter_dm_test_sales.md"
+        ],
+        "items_to_process": 9,
+        "classification_results": [
+          {
+            "time": "07:04:26",
+            "original": "facebook_test_sales_lead.md",
+            "domain": "business",
+            "source": "whatsapp",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_whatsapp_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "poster.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "TEST_FILE.txt",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "twitter_dm_test_sales.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          }
+        ],
+        "personal_count": 7,
+        "business_count": 3
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:27.361059",
+    "action_type": "route",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "classified_items",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "hitl": 7,
+      "auto": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-13T07:04:27.867783",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "generate_summary",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ],
+        "scan_results": [
+          "facebook_test_sales_lead.md",
+          "FILE_content.md",
+          "FILE_content_metadata.md",
+          "FILE_TEST_FILE.md",
+          "FILE_TEST_FILE_metadata.md",
+          "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+          "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+          "poster.md",
+          "twitter_dm_test_sales.md"
+        ],
+        "items_to_process": 9,
+        "classification_results": [
+          {
+            "time": "07:04:26",
+            "original": "facebook_test_sales_lead.md",
+            "domain": "business",
+            "source": "whatsapp",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_whatsapp_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "poster.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "TEST_FILE.txt",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "twitter_dm_test_sales.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          }
+        ],
+        "personal_count": 7,
+        "business_count": 3,
+        "hitl_count": 7,
+        "auto_routed_count": 3
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:27.881175",
+    "action_type": "generate_summary",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "social_messages",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-03-13T07:04:28.388956",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "generate_draft",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ],
+        "scan_results": [
+          "facebook_test_sales_lead.md",
+          "FILE_content.md",
+          "FILE_content_metadata.md",
+          "FILE_TEST_FILE.md",
+          "FILE_TEST_FILE_metadata.md",
+          "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+          "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+          "poster.md",
+          "twitter_dm_test_sales.md"
+        ],
+        "items_to_process": 9,
+        "classification_results": [
+          {
+            "time": "07:04:26",
+            "original": "facebook_test_sales_lead.md",
+            "domain": "business",
+            "source": "whatsapp",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_whatsapp_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "poster.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "TEST_FILE.txt",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "twitter_dm_test_sales.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          }
+        ],
+        "personal_count": 7,
+        "business_count": 3,
+        "hitl_count": 7,
+        "auto_routed_count": 3,
+        "summary_results": [
+          {
+            "time": "07:04:27",
+            "platform": "facebook",
+            "sender": "John Smith",
+            "lead_type": "urgent",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\facebook_draft_20260313_070427.md",
+            "original_file": "facebook_test_sales_lead.md"
+          }
+        ]
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:28.399519",
+    "action_type": "generate_draft",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "twitter_messages",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-03-13T07:04:28.906143",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "request_approval",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ],
+        "scan_results": [
+          "facebook_test_sales_lead.md",
+          "FILE_content.md",
+          "FILE_content_metadata.md",
+          "FILE_TEST_FILE.md",
+          "FILE_TEST_FILE_metadata.md",
+          "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+          "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+          "poster.md",
+          "twitter_dm_test_sales.md"
+        ],
+        "items_to_process": 9,
+        "classification_results": [
+          {
+            "time": "07:04:26",
+            "original": "facebook_test_sales_lead.md",
+            "domain": "business",
+            "source": "whatsapp",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_whatsapp_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "poster.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "TEST_FILE.txt",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "twitter_dm_test_sales.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          }
+        ],
+        "personal_count": 7,
+        "business_count": 3,
+        "hitl_count": 7,
+        "auto_routed_count": 3,
+        "summary_results": [
+          {
+            "time": "07:04:27",
+            "platform": "facebook",
+            "sender": "John Smith",
+            "lead_type": "urgent",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\facebook_draft_20260313_070427.md",
+            "original_file": "facebook_test_sales_lead.md"
+          }
+        ],
+        "draft_results": [
+          {
+            "time": "07:04:28",
+            "item_type": "dm",
+            "username": "TechStartupCo",
+            "lead_type": "sales_lead",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\twitter_draft_20260313_070428.md",
+            "original_file": "twitter_dm_test_sales.md"
+          }
+        ]
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:29.413887",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "wait_approval",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ],
+        "scan_results": [
+          "facebook_test_sales_lead.md",
+          "FILE_content.md",
+          "FILE_content_metadata.md",
+          "FILE_TEST_FILE.md",
+          "FILE_TEST_FILE_metadata.md",
+          "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+          "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+          "poster.md",
+          "twitter_dm_test_sales.md"
+        ],
+        "items_to_process": 9,
+        "classification_results": [
+          {
+            "time": "07:04:26",
+            "original": "facebook_test_sales_lead.md",
+            "domain": "business",
+            "source": "whatsapp",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_whatsapp_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "poster.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "TEST_FILE.txt",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "twitter_dm_test_sales.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          }
+        ],
+        "personal_count": 7,
+        "business_count": 3,
+        "hitl_count": 7,
+        "auto_routed_count": 3,
+        "summary_results": [
+          {
+            "time": "07:04:27",
+            "platform": "facebook",
+            "sender": "John Smith",
+            "lead_type": "urgent",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\facebook_draft_20260313_070427.md",
+            "original_file": "facebook_test_sales_lead.md"
+          }
+        ],
+        "draft_results": [
+          {
+            "time": "07:04:28",
+            "item_type": "dm",
+            "username": "TechStartupCo",
+            "lead_type": "sales_lead",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\twitter_draft_20260313_070428.md",
+            "original_file": "twitter_dm_test_sales.md"
+          }
+        ],
+        "pending_approval_count": 15
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:29.926017",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "execute_approved",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ],
+        "scan_results": [
+          "facebook_test_sales_lead.md",
+          "FILE_content.md",
+          "FILE_content_metadata.md",
+          "FILE_TEST_FILE.md",
+          "FILE_TEST_FILE_metadata.md",
+          "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+          "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+          "poster.md",
+          "twitter_dm_test_sales.md"
+        ],
+        "items_to_process": 9,
+        "classification_results": [
+          {
+            "time": "07:04:26",
+            "original": "facebook_test_sales_lead.md",
+            "domain": "business",
+            "source": "whatsapp",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_whatsapp_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "poster.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "TEST_FILE.txt",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "twitter_dm_test_sales.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          }
+        ],
+        "personal_count": 7,
+        "business_count": 3,
+        "hitl_count": 7,
+        "auto_routed_count": 3,
+        "summary_results": [
+          {
+            "time": "07:04:27",
+            "platform": "facebook",
+            "sender": "John Smith",
+            "lead_type": "urgent",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\facebook_draft_20260313_070427.md",
+            "original_file": "facebook_test_sales_lead.md"
+          }
+        ],
+        "draft_results": [
+          {
+            "time": "07:04:28",
+            "item_type": "dm",
+            "username": "TechStartupCo",
+            "lead_type": "sales_lead",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\twitter_draft_20260313_070428.md",
+            "original_file": "twitter_dm_test_sales.md"
+          }
+        ],
+        "pending_approval_count": 15,
+        "newly_approved": [
+          "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Approved\\linkedin_post_20260226_035655.md"
+        ],
+        "previously_approved": [
+          "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Approved\\linkedin_post_20260226_035655.md"
+        ]
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:29.939886",
+    "action_type": "execute_approved",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "approved_items",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:30.450409",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "publish",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ],
+        "scan_results": [
+          "facebook_test_sales_lead.md",
+          "FILE_content.md",
+          "FILE_content_metadata.md",
+          "FILE_TEST_FILE.md",
+          "FILE_TEST_FILE_metadata.md",
+          "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+          "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+          "poster.md",
+          "twitter_dm_test_sales.md"
+        ],
+        "items_to_process": 9,
+        "classification_results": [
+          {
+            "time": "07:04:26",
+            "original": "facebook_test_sales_lead.md",
+            "domain": "business",
+            "source": "whatsapp",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_whatsapp_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "poster.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "TEST_FILE.txt",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "twitter_dm_test_sales.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          }
+        ],
+        "personal_count": 7,
+        "business_count": 3,
+        "hitl_count": 7,
+        "auto_routed_count": 3,
+        "summary_results": [
+          {
+            "time": "07:04:27",
+            "platform": "facebook",
+            "sender": "John Smith",
+            "lead_type": "urgent",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\facebook_draft_20260313_070427.md",
+            "original_file": "facebook_test_sales_lead.md"
+          }
+        ],
+        "draft_results": [
+          {
+            "time": "07:04:28",
+            "item_type": "dm",
+            "username": "TechStartupCo",
+            "lead_type": "sales_lead",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\twitter_draft_20260313_070428.md",
+            "original_file": "twitter_dm_test_sales.md"
+          }
+        ],
+        "pending_approval_count": 15,
+        "newly_approved": [
+          "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Approved\\linkedin_post_20260226_035655.md"
+        ],
+        "previously_approved": [
+          "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Approved\\linkedin_post_20260226_035655.md"
+        ],
+        "hitl_results": [
+          {
+            "file": "linkedin_post_20260227_235744.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-27T23:57:44.127145",
+            "status": "pending_approval"
+          },
+          {
+            "file": "linkedin_post_20260228_000358.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-28T00:03:58.146703",
+            "status": "pending_approval"
+          },
+          {
+            "file": "linkedin_post_20260228_001741.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-28T00:17:41.831598",
+            "status": "pending_approval"
+          },
+          {
+            "file": "personal_facebook_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:30.462369",
+    "action_type": "publish",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "approved_items",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "moved": 1
+    }
+  },
+  {
+    "timestamp": "2026-03-13T07:04:30.972775",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "log_result",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ],
+        "scan_results": [
+          "facebook_test_sales_lead.md",
+          "FILE_content.md",
+          "FILE_content_metadata.md",
+          "FILE_TEST_FILE.md",
+          "FILE_TEST_FILE_metadata.md",
+          "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+          "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+          "poster.md",
+          "twitter_dm_test_sales.md"
+        ],
+        "items_to_process": 9,
+        "classification_results": [
+          {
+            "time": "07:04:26",
+            "original": "facebook_test_sales_lead.md",
+            "domain": "business",
+            "source": "whatsapp",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_whatsapp_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "poster.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "TEST_FILE.txt",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "twitter_dm_test_sales.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          }
+        ],
+        "personal_count": 7,
+        "business_count": 3,
+        "hitl_count": 7,
+        "auto_routed_count": 3,
+        "summary_results": [
+          {
+            "time": "07:04:27",
+            "platform": "facebook",
+            "sender": "John Smith",
+            "lead_type": "urgent",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\facebook_draft_20260313_070427.md",
+            "original_file": "facebook_test_sales_lead.md"
+          }
+        ],
+        "draft_results": [
+          {
+            "time": "07:04:28",
+            "item_type": "dm",
+            "username": "TechStartupCo",
+            "lead_type": "sales_lead",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\twitter_draft_20260313_070428.md",
+            "original_file": "twitter_dm_test_sales.md"
+          }
+        ],
+        "pending_approval_count": 15,
+        "newly_approved": [
+          "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Approved\\linkedin_post_20260226_035655.md"
+        ],
+        "previously_approved": [
+          "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Approved\\linkedin_post_20260226_035655.md"
+        ],
+        "hitl_results": [
+          {
+            "file": "linkedin_post_20260227_235744.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-27T23:57:44.127145",
+            "status": "pending_approval"
+          },
+          {
+            "file": "linkedin_post_20260228_000358.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-28T00:03:58.146703",
+            "status": "pending_approval"
+          },
+          {
+            "file": "linkedin_post_20260228_001741.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-28T00:17:41.831598",
+            "status": "pending_approval"
+          },
+          {
+            "file": "personal_facebook_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:30.981956",
+    "action_type": "log_result",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Logs\\ralph_session_ralph_20260313_070426.json",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "session_id": "ralph_20260313_070426",
+      "timestamp": "2026-03-13T07:04:30.980477",
+      "iterations": 10,
+      "status": "in_progress",
+      "state": {
+        "items_processed": 10,
+        "items_pending": 9,
+        "items_approved": 1,
+        "items_completed": 1,
+        "errors": [],
+        "steps_executed": [
+          {
+            "step": "scan",
+            "timestamp": "2026-03-13T07:04:26.165962",
+            "iteration": 1
+          },
+          {
+            "step": "classify",
+            "timestamp": "2026-03-13T07:04:26.682759",
+            "iteration": 2
+          },
+          {
+            "step": "route",
+            "timestamp": "2026-03-13T07:04:27.355683",
+            "iteration": 3
+          },
+          {
+            "step": "generate_summary",
+            "timestamp": "2026-03-13T07:04:27.867758",
+            "iteration": 4
+          },
+          {
+            "step": "generate_draft",
+            "timestamp": "2026-03-13T07:04:28.388938",
+            "iteration": 5
+          },
+          {
+            "step": "request_approval",
+            "timestamp": "2026-03-13T07:04:28.906135",
+            "iteration": 6
+          },
+          {
+            "step": "wait_approval",
+            "timestamp": "2026-03-13T07:04:29.413866",
+            "iteration": 7
+          },
+          {
+            "step": "execute_approved",
+            "timestamp": "2026-03-13T07:04:29.926009",
+            "iteration": 8
+          },
+          {
+            "step": "publish",
+            "timestamp": "2026-03-13T07:04:30.450391",
+            "iteration": 9
+          },
+          {
+            "step": "log_result",
+            "timestamp": "2026-03-13T07:04:30.972767",
+            "iteration": 10
+          }
+        ],
+        "start_time": "2026-03-13T07:04:26.158947",
+        "end_time": null
+      },
+      "context_summary": {
+        "items_processed": 9,
+        "personal": 7,
+        "business": 3,
+        "approved": 1,
+        "completed": 1
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-13T07:04:31.492677",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "move_to_done",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ],
+        "scan_results": [
+          "facebook_test_sales_lead.md",
+          "FILE_content.md",
+          "FILE_content_metadata.md",
+          "FILE_TEST_FILE.md",
+          "FILE_TEST_FILE_metadata.md",
+          "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+          "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+          "poster.md",
+          "twitter_dm_test_sales.md"
+        ],
+        "items_to_process": 9,
+        "classification_results": [
+          {
+            "time": "07:04:26",
+            "original": "facebook_test_sales_lead.md",
+            "domain": "business",
+            "source": "whatsapp",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_whatsapp_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "poster.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "TEST_FILE.txt",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "twitter_dm_test_sales.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          }
+        ],
+        "personal_count": 7,
+        "business_count": 3,
+        "hitl_count": 7,
+        "auto_routed_count": 3,
+        "summary_results": [
+          {
+            "time": "07:04:27",
+            "platform": "facebook",
+            "sender": "John Smith",
+            "lead_type": "urgent",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\facebook_draft_20260313_070427.md",
+            "original_file": "facebook_test_sales_lead.md"
+          }
+        ],
+        "draft_results": [
+          {
+            "time": "07:04:28",
+            "item_type": "dm",
+            "username": "TechStartupCo",
+            "lead_type": "sales_lead",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\twitter_draft_20260313_070428.md",
+            "original_file": "twitter_dm_test_sales.md"
+          }
+        ],
+        "pending_approval_count": 15,
+        "newly_approved": [
+          "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Approved\\linkedin_post_20260226_035655.md"
+        ],
+        "previously_approved": [
+          "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Approved\\linkedin_post_20260226_035655.md"
+        ],
+        "hitl_results": [
+          {
+            "file": "linkedin_post_20260227_235744.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-27T23:57:44.127145",
+            "status": "pending_approval"
+          },
+          {
+            "file": "linkedin_post_20260228_000358.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-28T00:03:58.146703",
+            "status": "pending_approval"
+          },
+          {
+            "file": "linkedin_post_20260228_001741.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-28T00:17:41.831598",
+            "status": "pending_approval"
+          },
+          {
+            "file": "personal_facebook_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:32.002685",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "scan",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ],
+        "scan_results": [
+          "facebook_test_sales_lead.md",
+          "FILE_content.md",
+          "FILE_content_metadata.md",
+          "FILE_TEST_FILE.md",
+          "FILE_TEST_FILE_metadata.md",
+          "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+          "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+          "poster.md",
+          "twitter_dm_test_sales.md"
+        ],
+        "items_to_process": 9,
+        "classification_results": [
+          {
+            "time": "07:04:26",
+            "original": "facebook_test_sales_lead.md",
+            "domain": "business",
+            "source": "whatsapp",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_whatsapp_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "poster.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "TEST_FILE.txt",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "twitter_dm_test_sales.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          }
+        ],
+        "personal_count": 7,
+        "business_count": 3,
+        "hitl_count": 7,
+        "auto_routed_count": 3,
+        "summary_results": [
+          {
+            "time": "07:04:27",
+            "platform": "facebook",
+            "sender": "John Smith",
+            "lead_type": "urgent",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\facebook_draft_20260313_070427.md",
+            "original_file": "facebook_test_sales_lead.md"
+          }
+        ],
+        "draft_results": [
+          {
+            "time": "07:04:28",
+            "item_type": "dm",
+            "username": "TechStartupCo",
+            "lead_type": "sales_lead",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\twitter_draft_20260313_070428.md",
+            "original_file": "twitter_dm_test_sales.md"
+          }
+        ],
+        "pending_approval_count": 15,
+        "newly_approved": [
+          "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Approved\\linkedin_post_20260226_035655.md"
+        ],
+        "previously_approved": [
+          "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Approved\\linkedin_post_20260226_035655.md"
+        ],
+        "hitl_results": [
+          {
+            "file": "linkedin_post_20260227_235744.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-27T23:57:44.127145",
+            "status": "pending_approval"
+          },
+          {
+            "file": "linkedin_post_20260228_000358.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-28T00:03:58.146703",
+            "status": "pending_approval"
+          },
+          {
+            "file": "linkedin_post_20260228_001741.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-28T00:17:41.831598",
+            "status": "pending_approval"
+          },
+          {
+            "file": "personal_facebook_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:32.018618",
+    "action_type": "scan",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Needs_Actions",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "items_found": 9
+    }
+  },
+  {
+    "timestamp": "2026-03-13T07:04:32.535780",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "classify",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ],
+        "scan_results": [
+          "facebook_test_sales_lead.md",
+          "FILE_content.md",
+          "FILE_content_metadata.md",
+          "FILE_TEST_FILE.md",
+          "FILE_TEST_FILE_metadata.md",
+          "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+          "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+          "poster.md",
+          "twitter_dm_test_sales.md"
+        ],
+        "items_to_process": 9,
+        "classification_results": [
+          {
+            "time": "07:04:26",
+            "original": "facebook_test_sales_lead.md",
+            "domain": "business",
+            "source": "whatsapp",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_whatsapp_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_content_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE.md",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "FILE_TEST_FILE_metadata.md",
+            "domain": "personal",
+            "source": "facebook",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+            "domain": "personal",
+            "source": "gmail",
+            "confidence": "high",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "poster.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "TEST_FILE.txt",
+            "domain": "personal",
+            "source": "unknown",
+            "confidence": "low",
+            "routed_to": "HITL",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260313_070426.md"
+          },
+          {
+            "time": "07:04:26",
+            "original": "twitter_dm_test_sales.md",
+            "domain": "business",
+            "source": "linkedin",
+            "confidence": "high",
+            "routed_to": "Auto LinkedIn Poster",
+            "status": "routed",
+            "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260313_070426.md"
+          }
+        ],
+        "personal_count": 7,
+        "business_count": 3,
+        "hitl_count": 7,
+        "auto_routed_count": 3,
+        "summary_results": [
+          {
+            "time": "07:04:27",
+            "platform": "facebook",
+            "sender": "John Smith",
+            "lead_type": "urgent",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\facebook_draft_20260313_070427.md",
+            "original_file": "facebook_test_sales_lead.md"
+          }
+        ],
+        "draft_results": [
+          {
+            "time": "07:04:28",
+            "item_type": "dm",
+            "username": "TechStartupCo",
+            "lead_type": "sales_lead",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\twitter_draft_20260313_070428.md",
+            "original_file": "twitter_dm_test_sales.md"
+          }
+        ],
+        "pending_approval_count": 15,
+        "newly_approved": [
+          "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Approved\\linkedin_post_20260226_035655.md"
+        ],
+        "previously_approved": [
+          "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Approved\\linkedin_post_20260226_035655.md"
+        ],
+        "hitl_results": [
+          {
+            "file": "linkedin_post_20260227_235744.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-27T23:57:44.127145",
+            "status": "pending_approval"
+          },
+          {
+            "file": "linkedin_post_20260228_000358.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-28T00:03:58.146703",
+            "status": "pending_approval"
+          },
+          {
+            "file": "linkedin_post_20260228_001741.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-28T00:17:41.831598",
+            "status": "pending_approval"
+          },
+          {
+            "file": "personal_facebook_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:32.547482",
+    "action_type": "process",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Needs_Actions",
+    "parameters": {
+      "directory": "Needs_Actions"
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:32.559275",
+    "action_type": "process",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260313_070426",
+    "target": "process",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "items_processed": 0,
+      "duration_seconds": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-03-13T07:04:32.572346",
+    "action_type": "classify",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "Needs_Actions",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "personal": 0,
+      "business": 0
+    }
+  },
+  {
+    "timestamp": "2026-03-13T07:04:33.083902",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "route",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ],
+        "scan_results": [
+          "facebook_test_sales_lead.md",
+          "FILE_content.md",
+          "FILE_content_metadata.md",
+          "FILE_TEST_FILE.md",
+          "FILE_TEST_FILE_metadata.md",
+          "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+          "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+          "poster.md",
+          "twitter_dm_test_sales.md"
+        ],
+        "items_to_process": 9,
+        "classification_results": [],
+        "personal_count": 0,
+        "business_count": 0,
+        "hitl_count": 7,
+        "auto_routed_count": 3,
+        "summary_results": [
+          {
+            "time": "07:04:27",
+            "platform": "facebook",
+            "sender": "John Smith",
+            "lead_type": "urgent",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\facebook_draft_20260313_070427.md",
+            "original_file": "facebook_test_sales_lead.md"
+          }
+        ],
+        "draft_results": [
+          {
+            "time": "07:04:28",
+            "item_type": "dm",
+            "username": "TechStartupCo",
+            "lead_type": "sales_lead",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\twitter_draft_20260313_070428.md",
+            "original_file": "twitter_dm_test_sales.md"
+          }
+        ],
+        "pending_approval_count": 15,
+        "newly_approved": [
+          "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Approved\\linkedin_post_20260226_035655.md"
+        ],
+        "previously_approved": [
+          "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Approved\\linkedin_post_20260226_035655.md"
+        ],
+        "hitl_results": [
+          {
+            "file": "linkedin_post_20260227_235744.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-27T23:57:44.127145",
+            "status": "pending_approval"
+          },
+          {
+            "file": "linkedin_post_20260228_000358.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-28T00:03:58.146703",
+            "status": "pending_approval"
+          },
+          {
+            "file": "linkedin_post_20260228_001741.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-28T00:17:41.831598",
+            "status": "pending_approval"
+          },
+          {
+            "file": "personal_facebook_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:33.097545",
+    "action_type": "route",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "classified_items",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "hitl": 0,
+      "auto": 0
+    }
+  },
+  {
+    "timestamp": "2026-03-13T07:04:33.611393",
+    "action_type": "execute_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "generate_summary",
+    "parameters": {
+      "context": {
+        "task_description": "Process multi-step task in Needs_Action",
+        "workflow": [
+          "scan",
+          "classify",
+          "route",
+          "generate_summary",
+          "generate_draft",
+          "request_approval",
+          "wait_approval",
+          "execute_approved",
+          "publish",
+          "log_result",
+          "move_to_done"
+        ],
+        "scan_results": [
+          "facebook_test_sales_lead.md",
+          "FILE_content.md",
+          "FILE_content_metadata.md",
+          "FILE_TEST_FILE.md",
+          "FILE_TEST_FILE_metadata.md",
+          "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+          "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+          "poster.md",
+          "twitter_dm_test_sales.md"
+        ],
+        "items_to_process": 9,
+        "classification_results": [],
+        "personal_count": 0,
+        "business_count": 0,
+        "hitl_count": 0,
+        "auto_routed_count": 0,
+        "summary_results": [
+          {
+            "time": "07:04:27",
+            "platform": "facebook",
+            "sender": "John Smith",
+            "lead_type": "urgent",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\facebook_draft_20260313_070427.md",
+            "original_file": "facebook_test_sales_lead.md"
+          }
+        ],
+        "draft_results": [
+          {
+            "time": "07:04:28",
+            "item_type": "dm",
+            "username": "TechStartupCo",
+            "lead_type": "sales_lead",
+            "priority": "high",
+            "status": "draft_created",
+            "draft_path": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\twitter_draft_20260313_070428.md",
+            "original_file": "twitter_dm_test_sales.md"
+          }
+        ],
+        "pending_approval_count": 15,
+        "newly_approved": [
+          "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Approved\\linkedin_post_20260226_035655.md"
+        ],
+        "previously_approved": [
+          "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Approved\\linkedin_post_20260226_035655.md"
+        ],
+        "hitl_results": [
+          {
+            "file": "linkedin_post_20260227_235744.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-27T23:57:44.127145",
+            "status": "pending_approval"
+          },
+          {
+            "file": "linkedin_post_20260228_000358.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-28T00:03:58.146703",
+            "status": "pending_approval"
+          },
+          {
+            "file": "linkedin_post_20260228_001741.md",
+            "type": "linkedin_post_draft",
+            "created": "2026-02-28T00:17:41.831598",
+            "status": "pending_approval"
+          },
+          {
+            "file": "personal_facebook_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_facebook_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_gmail_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260311_011047.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_065113.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_070325.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          },
+          {
+            "file": "personal_unknown_20260313_070426.md",
+            "type": "unknown",
+            "created": "unknown",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-03-13T07:04:33.627170",
+    "action_type": "generate_summary",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "social_messages",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "count": 0
+    }
+  },
+  {
+    "timestamp": "2026-03-13T07:04:34.141349",
+    "action_type": "execute_multi_step",
+    "actor": "ralph_loop_runner",
+    "session_id": "ralph_loop_runner_20260313_070426",
+    "target": "execute_multi_step",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "max_iterations",
+    "details": {
+      "iterations": 15,
+      "duration_seconds": 7.99,
+      "items_processed": 10,
+      "items_completed": 1
+    }
+  }
+]

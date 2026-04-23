@@ -1,0 +1,53 @@
+# AI Employee Vault - Git Ignore
+# Security rule: Secrets never sync between Cloud and Local
+# Cloud never stores: WhatsApp sessions, banking credentials, payment tokens
+
+# Credentials and tokens
+credentials.json
+.env
+*.key
+*.pem
+token.json
+watchers/token.json
+watchers/*.json
+client_secret_*.json
+
+# Browser sessions (contain login cookies)
+session/
+session/*/
+session/*/Default/
+session/*/Default/Sessions/
+
+# Node modules
+node_modules/
+*/node_modules/
+mcp_servers/*/node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# ML model (large file, optional to sync)
+# ml_model/classifier_model.pkl
+
+# Test files
+test_*.py
+
+# Logs (keep locally, optional sync)
+# Logs/
+# *.log

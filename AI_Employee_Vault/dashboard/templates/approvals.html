@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+
+{% block title %}Approvals - AI Employee Vault{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2><i class="bi bi-check-circle"></i> Approval Management</h2>
+    <span class="text-muted">{{ pending|length }} items pending approval</span>
+</div>
+
+{% if pending %}
+<div class="row">
+    {% for item in pending %}
+    <div class="col-md-6 mb-3">
+        <div class="table-card">
+            <div class="p-3 border-bottom">
+                <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                        <h5 class="mb-1">{{ item.name }}</h5>
+                        <span class="badge badge-pending">{{ item.type }}</span>
+                        <span class="badge bg-secondary ms-1">{{ item.source }}</span>
+                        <small class="text-muted ms-2">{{ item.age }}</small>
+                    </div>
+                </div>
+            </div>
+            <div class="p-3">
+                <div class="content-preview bg-light p-2 rounded mb-3">
+                    <pre class="mb-0" style="white-space: pre-wrap; font-size: 0.85rem;">{{ item.content }}</pre>
+                </div>
+                
+                <div class="d-flex gap-2">
+                    <form action="/approve/{{ item.name }}" method="POST" class="me-2">
+                        <button type="submit" class="btn btn-success btn-sm">
+                            <i class="bi bi-check-lg"></i> Approve
+                        </button>
+                    </form>
+                    <button class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#rejectModal{{ loop.index }}">
+                        <i class="bi bi-x-lg"></i> Reject
+                    </button>
+                </div>
+                
+                <!-- Reject Modal -->
+                <div class="modal fade" id="rejectModal{{ loop.index }}" tabindex="-1">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <form action="/reject/{{ item.name }}" method="POST">
+                                <div class="modal-header">
+                                    <h5 class="modal-title">Reject Item</h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                </div>
+                                <div class="modal-body">
+                                    <div class="mb-3">
+                                        <label class="form-label">Reason for rejection:</label>
+                                        <textarea name="reason" class="form-control" rows="3" placeholder="Enter reason..."></textarea>
+                                    </div>
+                                </div>
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                                    <button type="submit" class="btn btn-danger">Reject</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% else %}
+<div class="table-card text-center py-5">
+    <i class="bi bi-check-circle text-success" style="font-size: 4rem;"></i>
+    <h4 class="mt-3">All Caught Up!</h4>
+    <p class="text-muted">No items pending approval</p>
+</div>
+{% endif %}
+{% endblock %}

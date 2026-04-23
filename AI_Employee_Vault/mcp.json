@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "email": {
+      "command": "node",
+      "args": ["mcp_servers/email-mcp/index.js"],
+      "cwd": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault",
+      "env": {},
+      "description": "Gmail MCP Server - Draft and send emails with HITL approval workflow",
+      "capabilities": ["draft_email", "send_email", "list_drafts", "approve_draft"]
+    }
+  }
+}

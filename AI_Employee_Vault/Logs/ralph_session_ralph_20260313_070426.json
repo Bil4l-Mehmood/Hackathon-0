@@ -1,0 +1,74 @@
+{
+  "session_id": "ralph_20260313_070426",
+  "timestamp": "2026-03-13T07:04:30.980477",
+  "iterations": 10,
+  "status": "in_progress",
+  "state": {
+    "items_processed": 10,
+    "items_pending": 9,
+    "items_approved": 1,
+    "items_completed": 1,
+    "errors": [],
+    "steps_executed": [
+      {
+        "step": "scan",
+        "timestamp": "2026-03-13T07:04:26.165962",
+        "iteration": 1
+      },
+      {
+        "step": "classify",
+        "timestamp": "2026-03-13T07:04:26.682759",
+        "iteration": 2
+      },
+      {
+        "step": "route",
+        "timestamp": "2026-03-13T07:04:27.355683",
+        "iteration": 3
+      },
+      {
+        "step": "generate_summary",
+        "timestamp": "2026-03-13T07:04:27.867758",
+        "iteration": 4
+      },
+      {
+        "step": "generate_draft",
+        "timestamp": "2026-03-13T07:04:28.388938",
+        "iteration": 5
+      },
+      {
+        "step": "request_approval",
+        "timestamp": "2026-03-13T07:04:28.906135",
+        "iteration": 6
+      },
+      {
+        "step": "wait_approval",
+        "timestamp": "2026-03-13T07:04:29.413866",
+        "iteration": 7
+      },
+      {
+        "step": "execute_approved",
+        "timestamp": "2026-03-13T07:04:29.926009",
+        "iteration": 8
+      },
+      {
+        "step": "publish",
+        "timestamp": "2026-03-13T07:04:30.450391",
+        "iteration": 9
+      },
+      {
+        "step": "log_result",
+        "timestamp": "2026-03-13T07:04:30.972767",
+        "iteration": 10
+      }
+    ],
+    "start_time": "2026-03-13T07:04:26.158947",
+    "end_time": null
+  },
+  "context_summary": {
+    "items_processed": 9,
+    "personal": 7,
+    "business": 3,
+    "approved": 1,
+    "completed": 1
+  }
+}

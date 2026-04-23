@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+
+{% block title %}CEO Briefings - AI Employee Vault{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2><i class="bi bi-file-earmark-bar-graph"></i> CEO Briefings</h2>
+    <span class="text-muted">{{ briefings|length }} briefings</span>
+</div>
+
+{% if briefings %}
+<div class="row">
+    {% for briefing in briefings %}
+    <div class="col-12 mb-3">
+        <div class="table-card">
+            <div class="p-3 border-bottom">
+                <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                        <h5 class="mb-1">{{ briefing.name }}</h5>
+                        <span class="badge bg-info">Week {{ briefing.week }}</span>
+                        <span class="badge bg-secondary ms-1">{{ briefing.period }}</span>
+                        <small class="text-muted ms-2">Generated: {{ briefing.generated[:10] }}</small>
+                    </div>
+                </div>
+            </div>
+            <div class="p-3">
+                <details>
+                    <summary class="cursor-pointer">View Full Briefing</summary>
+                    <pre class="bg-light p-3 mt-2 rounded" style="max-height: 600px; overflow-y: auto; font-size: 0.85rem;">{{ briefing.content }}</pre>
+                </details>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% else %}
+<div class="table-card text-center py-5">
+    <i class="bi bi-file-earmark text-muted" style="font-size: 4rem;"></i>
+    <h4 class="mt-3">No Briefings Generated</h4>
+    <p class="text-muted">Run the Weekly Audit Briefer to generate CEO briefings</p>
+    <button class="btn btn-primary mt-2" onclick="location.href='/'">
+        <i class="bi bi-play-circle"></i> Run from Dashboard
+    </button>
+</div>
+{% endif %}
+{% endblock %}

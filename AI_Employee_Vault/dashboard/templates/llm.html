@@ -1,0 +1,161 @@
+{% extends "base.html" %}
+
+{% block title %}LLM Generator - AI Employee Vault{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2><i class="bi bi-magic"></i> LLM Content Generator</h2>
+</div>
+
+{% if status.error %}
+<div class="alert alert-danger">{{ status.error }}</div>
+{% else %}
+
+<!-- Status -->
+<div class="row g-3 mb-4">
+    <div class="col-md-4">
+        <div class="stat-card text-center">
+            <div class="stat-value text-primary" style="font-size: 1.5rem; text-transform: capitalize;">{{ status.provider }}</div>
+            <div class="stat-label">Active Provider</div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="stat-card text-center">
+            <div class="stat-value text-success" style="font-size: 1.5rem;">{{ status.model }}</div>
+            <div class="stat-label">Model</div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="stat-card text-center">
+            <div class="stat-value text-info" style="font-size: 1.5rem;">{{ status.temperature }}</div>
+            <div class="stat-label">Temperature</div>
+        </div>
+    </div>
+</div>
+
+<!-- Content Generator Form -->
+<div class="row g-3">
+    <div class="col-md-4">
+        <div class="table-card">
+            <div class="p-3 border-bottom">
+                <h5 class="mb-0">Generate Content</h5>
+            </div>
+            <div class="p-3">
+                <div class="mb-3">
+                    <label class="form-label">Content Type</label>
+                    <select id="contentType" class="form-select" onchange="updateForm()">
+                        <option value="linkedin">LinkedIn Post</option>
+                        <option value="email">Email Response</option>
+                        <option value="tweet">Tweet/X Post</option>
+                        <option value="whatsapp">WhatsApp Response</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Tone</label>
+                    <select id="tone" class="form-select">
+                        <option value="professional" selected>Professional</option>
+                        <option value="friendly">Friendly</option>
+                        <option value="formal">Formal</option>
+                        <option value="casual">Casual</option>
+                        <option value="excited">Excited</option>
+                    </select>
+                </div>
+
+                <!-- Dynamic fields -->
+                <div id="field-linkedin" class="dynamic-field">
+                    <label class="form-label">Lead Content</label>
+                    <textarea id="lead" class="form-control" rows="4" placeholder="Describe the business lead..."></textarea>
+                </div>
+                <div id="field-email" class="dynamic-field d-none">
+                    <label class="form-label">Original Email</label>
+                    <textarea id="original" class="form-control" rows="3" placeholder="Paste the original email..."></textarea>
+                    <div class="mt-2">
+                        <label class="form-label">Response Type</label>
+                        <select id="response_type" class="form-select">
+                            <option value="sales_reply">Sales Reply</option>
+                            <option value="general_reply">General Reply</option>
+                            <option value="follow_up">Follow Up</option>
+                            <option value="decline">Decline</option>
+                            <option value="meeting_request">Meeting Request</option>
+                        </select>
+                    </div>
+                    <div class="mt-2">
+                        <label class="form-label">Sender Name (optional)</label>
+                        <input type="text" id="sender_name" class="form-control" placeholder="John Doe">
+                    </div>
+                </div>
+                <div id="field-tweet" class="dynamic-field d-none">
+                    <label class="form-label">Topic</label>
+                    <input type="text" id="topic" class="form-control" placeholder="What to tweet about?">
+                </div>
+                <div id="field-whatsapp" class="dynamic-field d-none">
+                    <label class="form-label">Received Message</label>
+                    <textarea id="message" class="form-control" rows="3" placeholder="Paste the received message..."></textarea>
+                </div>
+
+                <button class="btn btn-primary w-100 mt-3" onclick="generateContent()">
+                    <i class="bi bi-magic"></i> Generate
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-8">
+        <div class="table-card h-100">
+            <div class="p-3 border-bottom">
+                <h5 class="mb-0">Generated Content</h5>
+            </div>
+            <div class="p-3">
+                <div id="generatedContent" class="bg-light p-3 rounded" style="min-height: 300px; white-space: pre-wrap;">
+                    <span class="text-muted">Generated content will appear here...</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endif %}
+{% endblock %}
+
+{% block extra_js %}
+<script>
+function updateForm() {
+    const type = document.getElementById('contentType').value;
+    document.querySelectorAll('.dynamic-field').forEach(el => el.classList.add('d-none'));
+    document.getElementById(`field-${type}`).classList.remove('d-none');
+}
+
+function generateContent() {
+    const type = document.getElementById('contentType').value;
+    const tone = document.getElementById('tone').value;
+    const data = { type, tone };
+
+    if (type === 'linkedin') data.lead = document.getElementById('lead').value;
+    else if (type === 'email') {
+        data.original = document.getElementById('original').value;
+        data.response_type = document.getElementById('response_type').value;
+        data.sender_name = document.getElementById('sender_name').value;
+    }
+    else if (type === 'tweet') data.topic = document.getElementById('topic').value;
+    else if (type === 'whatsapp') data.message = document.getElementById('message').value;
+
+    document.getElementById('generatedContent').innerHTML = '<span class="text-muted">Generating...</span>';
+
+    fetch('/api/llm/generate', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data)
+    })
+    .then(r => r.json())
+    .then(result => {
+        if (result.status === 'success') {
+            document.getElementById('generatedContent').textContent = result.content;
+        } else {
+            document.getElementById('generatedContent').innerHTML = `<span class="text-danger">Error: ${result.message}</span>`;
+        }
+    })
+    .catch(err => {
+        document.getElementById('generatedContent').innerHTML = `<span class="text-danger">Error: ${err.message}</span>`;
+    });
+}
+</script>
+{% endblock %}

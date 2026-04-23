@@ -1,0 +1,163 @@
+{
+  "timestamp": "2026-04-05T17:55:54.564455",
+  "lead_scoring": "Use score_lead(content) to score individual leads",
+  "revenue_forecast": {
+    "historical_revenue": 750.0,
+    "pipeline_potential": 0,
+    "expected_revenue": 0.0,
+    "forecast_30d": 3000.0,
+    "conversion_rate": 100.0,
+    "daily_average": 250.0,
+    "confidence": "low",
+    "data_points": {
+      "completed_tasks": 3,
+      "pipeline_items": 12,
+      "approved": 18,
+      "rejected": 0
+    }
+  },
+  "anomalies": [
+    {
+      "type": "stale_item",
+      "severity": "high",
+      "location": "Needs_Actions",
+      "item": "facebook_test_sales_lead.md",
+      "age_hours": 616.5,
+      "message": "Item in Needs_Actions is 617h old (threshold: 72h)"
+    },
+    {
+      "type": "stale_item",
+      "severity": "high",
+      "location": "Needs_Actions",
+      "item": "FILE_content.md",
+      "age_hours": 976.4,
+      "message": "Item in Needs_Actions is 976h old (threshold: 72h)"
+    },
+    {
+      "type": "stale_item",
+      "severity": "high",
+      "location": "Needs_Actions",
+      "item": "FILE_content_metadata.md",
+      "age_hours": 976.4,
+      "message": "Item in Needs_Actions is 976h old (threshold: 72h)"
+    },
+    {
+      "type": "stale_item",
+      "severity": "high",
+      "location": "Needs_Actions",
+      "item": "FILE_TEST_FILE.md",
+      "age_hours": 976.2,
+      "message": "Item in Needs_Actions is 976h old (threshold: 72h)"
+    },
+    {
+      "type": "stale_item",
+      "severity": "high",
+      "location": "Needs_Actions",
+      "item": "FILE_TEST_FILE_metadata.md",
+      "age_hours": 976.2,
+      "message": "Item in Needs_Actions is 976h old (threshold: 72h)"
+    },
+    {
+      "type": "stale_item",
+      "severity": "high",
+      "location": "Needs_Actions",
+      "item": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+      "age_hours": 879.8,
+      "message": "Item in Needs_Actions is 880h old (threshold: 72h)"
+    },
+    {
+      "type": "stale_item",
+      "severity": "high",
+      "location": "Needs_Actions",
+      "item": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+      "age_hours": 740.3,
+      "message": "Item in Needs_Actions is 740h old (threshold: 72h)"
+    },
+    {
+      "type": "stale_item",
+      "severity": "high",
+      "location": "Needs_Actions",
+      "item": "poster.md",
+      "age_hours": 882.1,
+      "message": "Item in Needs_Actions is 882h old (threshold: 72h)"
+    },
+    {
+      "type": "stale_item",
+      "severity": "high",
+      "location": "Needs_Actions",
+      "item": "twitter_dm_test_sales.md",
+      "age_hours": 565.5,
+      "message": "Item in Needs_Actions is 566h old (threshold: 72h)"
+    }
+  ],
+  "bottleneck_predictions": [
+    {
+      "type": "processing_slowdown",
+      "probability": "high",
+      "current_avg_age_hours": 843.3,
+      "message": "Processing is slowing down. Average queue age: 843.3h",
+      "recommendation": "Increase processing frequency or add more processing capacity"
+    }
+  ],
+  "trends": {
+    "period_days": 7,
+    "daily_stats": [
+      {
+        "date": "2026-04-05",
+        "completed": 0,
+        "errors": 4
+      },
+      {
+        "date": "2026-04-04",
+        "completed": 0,
+        "errors": 0
+      },
+      {
+        "date": "2026-04-03",
+        "completed": 0,
+        "errors": 0
+      },
+      {
+        "date": "2026-04-02",
+        "completed": 0,
+        "errors": 0
+      },
+      {
+        "date": "2026-04-01",
+        "completed": 0,
+        "errors": 0
+      },
+      {
+        "date": "2026-03-31",
+        "completed": 0,
+        "errors": 0
+      },
+      {
+        "date": "2026-03-30",
+        "completed": 0,
+        "errors": 0
+      }
+    ],
+    "overall": {
+      "total_completed": 0,
+      "total_errors": 4,
+      "avg_daily_completed": 0.0,
+      "avg_daily_errors": 0.6,
+      "error_rate": 100.0
+    }
+  },
+  "recommendations": [
+    {
+      "priority": "critical",
+      "category": "errors",
+      "action": "Address critical errors",
+      "detail": "9 high-severity anomalies detected. Check /errors dashboard."
+    },
+    {
+      "priority": "low",
+      "category": "ml",
+      "action": "Train ML classifier",
+      "detail": "Only 11 training samples. More data improves accuracy."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+
+{% block title %}Needs Actions Queue - AI Employee Vault{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2><i class="bi bi-inbox"></i> Needs Actions Queue</h2>
+    <span class="text-muted">{{ items|length }} items in queue</span>
+</div>
+
+{% if items %}
+<div class="table-card">
+    <div class="table-responsive">
+        <table class="table table-hover mb-0">
+            <thead>
+                <tr>
+                    <th>File Name</th>
+                    <th>Type</th>
+                    <th>Priority</th>
+                    <th>Keywords</th>
+                    <th>Age</th>
+                    <th>Preview</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for item in items %}
+                <tr>
+                    <td><code class="text-truncate d-inline-block" style="max-width: 200px;">{{ item.name }}</code></td>
+                    <td><span class="badge bg-info">{{ item.type }}</span></td>
+                    <td>
+                        {% if item.priority == 'high' %}
+                        <span class="badge bg-danger">High</span>
+                        {% elif item.priority == 'medium' %}
+                        <span class="badge bg-warning">Medium</span>
+                        {% else %}
+                        <span class="badge bg-secondary">Normal</span>
+                        {% endif %}
+                    </td>
+                    <td><small>{{ item.keywords }}</small></td>
+                    <td>{{ item.age }}</td>
+                    <td><small class="text-muted text-truncate d-inline-block" style="max-width: 200px;">{{ item.content }}</small></td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% else %}
+<div class="table-card text-center py-5">
+    <i class="bi bi-inbox text-muted" style="font-size: 4rem;"></i>
+    <h4 class="mt-3">Queue is Empty</h4>
+    <p class="text-muted">No items need processing</p>
+</div>
+{% endif %}
+{% endblock %}

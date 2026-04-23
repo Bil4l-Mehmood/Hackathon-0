@@ -1,0 +1,49 @@
+{
+  "thresholds": {
+    "queue_low": 10,
+    "queue_normal": 20,
+    "queue_high": 50,
+    "queue_critical": 100,
+    "error_rate_low": 0.05,
+    "error_rate_high": 0.2,
+    "error_rate_critical": 0.5,
+    "cpu_high": 80,
+    "memory_high": 85,
+    "disk_high": 90
+  },
+  "watcher_intervals": {
+    "gmail_watcher": {
+      "base": 120,
+      "min": 30,
+      "max": 300
+    },
+    "linkedin_watcher": {
+      "base": 60,
+      "min": 15,
+      "max": 180
+    },
+    "whatsapp_watcher": {
+      "base": 30,
+      "min": 10,
+      "max": 120
+    },
+    "facebook_watcher": {
+      "base": 60,
+      "min": 15,
+      "max": 180
+    },
+    "twitter_watcher": {
+      "base": 60,
+      "min": 15,
+      "max": 180
+    }
+  },
+  "max_parallel_processors": 4,
+  "current_parallel": 1,
+  "paused": true,
+  "paused_watchers": [
+    "linkedin_watcher",
+    "facebook_watcher",
+    "twitter_watcher"
+  ]
+}

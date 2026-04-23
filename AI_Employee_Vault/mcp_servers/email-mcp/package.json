@@ -1,0 +1,17 @@
+{
+  "name": "email-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server for Gmail - Draft and Send Emails with HITL Approval",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "googleapis": "^140.0.0"
+  },
+  "keywords": ["mcp", "email", "gmail"],
+  "license": "MIT"
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "text": "---\ntype: social_message\nplatform: facebook\nfrom: John Smith\nreceived: 2026-03-10T14:30:00\npriority: high\nstatus: pending\nkeywords: sales, project\nchat_name: John Smith\nmessage_id: test_12345\n---\n\n# Facebook Message\n\n**From:** John Smith\n**Platform:** Facebook\n**Chat/Thread:** John Smith\n**Received:** 2026-03-10 14:30:00\n**Priority:** High\n\n---\n\n## Message Content\n\nHi! I saw your profile and I'm interested in your services. We have a sales project that needs immediate attention. Our company is looking for a solution to improve our client management system. Can we discuss pricing and timeline? This is a potential $50k project. Let me know if you're available for a call this week.\n\n---\n\n## Actions\n\n- [ ] Review and classify (personal vs business)\n- [ ] Route to Cross Domain Integrator\n- [ ] Update status in frontmatter when done\n",
+    "label": "business_whatsapp",
+    "domain": "business",
+    "source": "whatsapp",
+    "filename": "facebook_test_sales_lead.md",
+    "added": "2026-04-05T17:38:20.078810"
+  },
+  {
+    "text": "",
+    "label": "personal_unknown",
+    "domain": "personal",
+    "source": "unknown",
+    "filename": "FILE_content.md",
+    "added": "2026-04-05T17:38:20.079332"
+  },
+  {
+    "text": "---\ntype: file_drop\noriginal_name: content.md\nsize: 0\nstatus: pending\n---\n# Metadata for content.md\n\nOriginal file: content.md\nSize: 0 bytes\nStatus: pending\n",
+    "label": "personal_facebook",
+    "domain": "personal",
+    "source": "facebook",
+    "filename": "FILE_content_metadata.md",
+    "added": "2026-04-05T17:38:20.079609"
+  },
+  {
+    "text": "# Test File for Bronze Tier Validation\n\nThis is a simulated file drop to test the complete workflow.\n\n## Content\n- Purpose: Validate Bronze Tier requirements\n- Date: 2026-02-24\n- Status: Test file for processing\n\n## Action Required\nProcess this file through the complete workflow:\n1. Inbox \u2192 Needs_Actions (via Watcher)\n2. Analyze with Task Analyzer\n3. Create Plan.md\n4. Move to Done\n",
+    "label": "personal_unknown",
+    "domain": "personal",
+    "source": "unknown",
+    "filename": "FILE_TEST_FILE.md",
+    "added": "2026-04-05T17:38:20.079959"
+  },
+  {
+    "text": "---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FILE.md\n\nOriginal file: TEST_FILE.md\nSize: 412 bytes\nStatus: pending\n",
+    "label": "personal_facebook",
+    "domain": "personal",
+    "source": "facebook",
+    "filename": "FILE_TEST_FILE_metadata.md",
+    "added": "2026-04-05T17:38:20.080223"
+  },
+  {
+    "text": "---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim - Sales intern\nreceived: 2026-02-17T14:03:47+00:00\npriority: medium\nstatus: pending\nkeywords: sales\nmessage_id: 19c6bea12748316d\n---\n\n# Email: Bilal, add Syeda Amna Wasim - Sales intern\n\n**From:** LinkedIn <messages-noreply@linkedin.com>  \n**Received:** 2026-02-17 14:03:47  \n**Priority:** medium\n\n---\n\n## Message\n\nDo you know Syeda Amna Wasim?1 mutual connection\n\n\n\nYes, connect: https://www.linkedin.com/comm/mynetwork/send-invite/syeda-amna-wasim-092a53378/?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3Bx%2BVuW3rWQay09J283RAGgg%3D%3D&midSig=3PB79VaRlHus81&midToken=AQF42B57gxRCcQ&trkEmail=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A1567252910-null-o9n2ab%7Emlqob4l1%7Evm-null-null&trk=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A1567252910&_sig=2yEhtS8UFHus81\n\n\n\n\n\nMore people you may know\n\n            \n\n    laiba nadeem\n\nFull stack developer\n\nhttps://www.linkedin.com/comm/mynetwork/send-invite/laiba-nadeem-9b36b8373/?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3Bx%2BVuW3rWQay09J283RAGgg%3D%3D&midSig=3PB79VaRlHus81&midToken=AQF42B57gxRCcQ&trkEmail=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A1551462039-null-o9n2ab%7Emlqob4l1%7Evm-null-null&trk=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A1551462039&_sig=2nIVtV5hBHus811 mutual connection\n\n            \n\n    Mohammad Ahad\n\n\u201cInnovative IT Executive | Driving Technological Transformation and Strategic Growth\u201d\n\nhttps://www.linkedin.com/comm/mynetwork/send-invite/ahad-advertiser/?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3Bx%2BVuW3rWQay09J283RAGgg%3D%3D&midSig=3PB79VaRlHus81&midToken=AQF42B57gxRCcQ&trkEmail=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A1239507294-null-o9n2ab%7Emlqob4l1%7Evm-null-null&trk=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A1239507294&_sig=2xHFQf_tFHus814 mutual connections\n\n            \n\n    Zeeshan Masood (SR ",
+    "label": "personal_gmail",
+    "domain": "personal",
+    "source": "gmail",
+    "filename": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+    "added": "2026-04-05T17:38:20.080675"
+  },
+  {
+    "text": "---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim - Sales intern\nreceived: 2026-02-24T14:04:14+00:00\npriority: medium\nstatus: pending\nkeywords: sales\nmessage_id: 19c8ff70564d1586\n---\n\n# Email: Bilal, add Syeda Amna Wasim - Sales intern\n\n**From:** LinkedIn <messages-noreply@linkedin.com>  \n**Received:** 2026-02-24 14:04:14  \n**Priority:** medium\n\n---\n\n## Message\n\nDo you know Syeda Amna Wasim?1 mutual connection\n\n\n\nYes, connect: https://www.linkedin.com/comm/mynetwork/send-invite/syeda-amna-wasim-092a53378/?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BRaD%2BuXH5TYmyOVizXrfMjQ%3D%3D&midSig=3yuijESKncEc81&midToken=AQF42B57gxRCcQ&trkEmail=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A1567252910-null-o9n2ab%7Emm0oe3v9%7Ets-null-null&trk=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A1567252910&_sig=3Lba9mQBLcEc81\n\n\n\n\n\nMore people you may know\n\n            \n\n    Rizwan Ullah Baig\n\nSenior Medical Biller/ IR@KIU\n\nhttps://www.linkedin.com/comm/mynetwork/send-invite/rizwan-ullah-baig-373174381/?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BRaD%2BuXH5TYmyOVizXrfMjQ%3D%3D&midSig=3yuijESKncEc81&midToken=AQF42B57gxRCcQ&trkEmail=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A1579986951-null-o9n2ab%7Emm0oe3v9%7Ets-null-null&trk=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A1579986951&_sig=3rspqmx0XcEc811 mutual connection\n\n            \n\n    laiba nadeem\n\nFull stack developer\n\nhttps://www.linkedin.com/comm/mynetwork/send-invite/laiba-nadeem-9b36b8373/?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BRaD%2BuXH5TYmyOVizXrfMjQ%3D%3D&midSig=3yuijESKncEc81&midToken=AQF42B57gxRCcQ&trkEmail=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A1551462039-null-o9n2ab%7Emm0oe3v9%7Ets-null-null&trk=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A1551462039&_sig=32esDLeszcEc811 mutual connection\n\n            \n\n    Mohammad Ahad\n\n\u201cInnovative IT Executive | Driving Technologi",
+    "label": "personal_gmail",
+    "domain": "personal",
+    "source": "gmail",
+    "filename": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+    "added": "2026-04-05T17:38:20.081146"
+  },
+  {
+    "text": "\ud83d\ude80 Taking Action on Sales, Clients & Projects\nEvery successful business grows through strong sales strategy,\nmeaningful client relationships, and well-executed projects.\n\ud83d\udd39 Sales is not just about closing deals --- it's about\nunderstanding needs and delivering real value.  \n\ud83d\udd39 Clients are not transactions --- they are long-term partnerships\nbuilt on trust.  \n\ud83d\udd39 Projects are not tasks --- they are opportunities to showcase\nexcellence and results.\nAt this stage, I'm focusing on: - Improving sales pipelines\\\nStrengthening client communication\\\nDelivering projects with measurable impact\nGrowth happens when action replaces intention.  \nLet's build, execute, and deliver. \ud83d\udcbc\u2728\n#Sales #Clients #Projects #BusinessGrowth #Execution #Leadership",
+    "label": "business_linkedin",
+    "domain": "business",
+    "source": "linkedin",
+    "filename": "poster.md",
+    "added": "2026-04-05T17:38:20.081499"
+  },
+  {
+    "text": "---\ntype: twitter_dm\nplatform: twitter\nfrom: TechStartupCo\nusername: TechStartupCo\nreceived: 2026-03-10T15:45:00\npriority: high\nstatus: pending\nkeywords: sales, project\ntweet_id: test_twitter_12345\nitem_type: dm\n---\n\n# Twitter (X) DM\n\n**From:** @TechStartupCo\n**Platform:** Twitter (X)\n**Type:** DM\n**Received:** 2026-03-10 15:45:00\n**Priority:** High\n\n---\n\n## Summary\n\nHey! We're a tech startup looking for a development partner for our new SaaS platform. Interested in discussing a potential sales project with you. Budget is $75k. Let me know if you're available!\n\n---\n\n## Full Content\n\nHey! We're a tech startup looking for a development partner for our new SaaS platform. \n\nWe've been following your work and impressed with your portfolio. Interested in discussing a potential sales project with you. \n\nOur requirements:\n- Full-stack development\n- Cloud infrastructure setup\n- 3-month timeline\n- Budget is $75k\n\nLet me know if you're available for a call this week to discuss further!\n\nThanks,\nTechStartupCo Team\n\n---\n\n## Actions\n\n- [ ] Review and classify (personal vs business)\n- [ ] Route to Cross Domain Integrator\n- [ ] For DMs: Draft response using Twitter Post Generator\n- [ ] For mentions: Consider engagement/response\n- [ ] Update status in frontmatter when done\n",
+    "label": "business_linkedin",
+    "domain": "business",
+    "source": "linkedin",
+    "filename": "twitter_dm_test_sales.md",
+    "added": "2026-04-05T17:38:20.081903"
+  },
+  {
+    "text": "---\ntype: email\nfrom: client@example.com\nsubject: Urgent: Sales Project Proposal\nreceived: 2026-02-26T10:30:00\npriority: high\nstatus: pending\nkeywords: sales, project, client\nmessage_id: test_simulation_001\n---\n\n# Email: Urgent: Sales Project Proposal\n\n**From:** client@example.com  \n**Received:** 2026-02-26 10:30:00  \n**Priority:** high\n\n---\n\n## Message\n\nHi Team,\n\nWe are interested in your sales services for a new client project. \nThis is urgent and requires immediate attention.\n\nBudget: $750\n\nPlease respond with your availability.\n\nBest regards,\nTest Client\n\n---\n\n## Actions\n\n- [ ] Review and respond\n- [ ] Update status in frontmatter when done\n",
+    "label": "business_gmail",
+    "domain": "business",
+    "source": "gmail",
+    "filename": "gmail_20260226_103000_test_simulation.md",
+    "added": "2026-04-05T17:38:20.114816"
+  },
+  {
+    "text": "---\ntype: linkedin_post_draft\nsource: gmail_20260226_103000_test_simulation.md\ncreated: 2026-02-26T03:56:55.686427\nstatus: pending_approval\nkeywords: sales, client, project\noriginal_sender: client@example.com\n---\n\n# LinkedIn Post Draft\n\n**Created:** 2026-02-26 03:56:55  \n**Source:** gmail_20260226_103000_test_simulation.md  \n**Status:** Pending Approval (HITL required)\n\n---\n\n## Draft Content\n\nExcited to offer for a new client project for your business needs! DM for more.\n\n#Business #Services #Professional\n\n---\n\n## Source Lead Information\n\n**From:** client@example.com  \n**Original Type:** email  \n**Matched Keywords:** sales, client, project\n\n---\n\n## Approval Checklist\n\n- [ ] Review post content for accuracy\n- [ ] Ensure polite and professional tone (Company Handbook)\n- [ ] Verify service/benefit alignment\n- [ ] Approve for publishing\n\n---\n\n## Actions\n\nTo approve: Move this file to /Approved/ and publish manually\nTo reject: Move this file to /Rejected/ with reason\n\n",
+    "label": "business_gmail",
+    "domain": "business",
+    "source": "gmail",
+    "filename": "linkedin_post_20260226_035655.md",
+    "added": "2026-04-05T17:38:20.115084"
+  }
+]

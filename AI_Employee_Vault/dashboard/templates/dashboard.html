@@ -1,0 +1,309 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - AI Employee Vault{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2><i class="bi bi-speedometer2"></i> Dashboard</h2>
+    <div>
+        <span class="text-muted me-2">Last updated: <span id="last-updated">{{ stats.last_updated }}</span></span>
+        <button class="btn btn-sm btn-primary" onclick="refreshStats()">
+            <i class="bi bi-arrow-clockwise"></i> Refresh
+        </button>
+    </div>
+</div>
+
+<!-- Stats Cards -->
+<div class="row g-3 mb-4">
+    <div class="col-md-2">
+        <div class="stat-card text-center">
+            <div class="stat-value text-primary">{{ stats.queues.needs_actions }}</div>
+            <div class="stat-label">Needs Actions</div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="stat-card text-center">
+            <div class="stat-value text-warning">{{ stats.queues.pending_approval }}</div>
+            <div class="stat-label">Pending Approval</div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="stat-card text-center">
+            <div class="stat-value text-success">{{ stats.queues.approved }}</div>
+            <div class="stat-label">Approved</div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="stat-card text-center">
+            <div class="stat-value text-danger">{{ stats.queues.rejected }}</div>
+            <div class="stat-label">Rejected</div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="stat-card text-center">
+            <div class="stat-value text-secondary">{{ stats.queues.done }}</div>
+            <div class="stat-label">Completed</div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="stat-card text-center">
+            <div class="stat-value" style="color: #8b5cf6;">{{ stats.queues.plans }}</div>
+            <div class="stat-label">Draft Plans</div>
+        </div>
+    </div>
+</div>
+
+<!-- Audit Stats -->
+<div class="row g-3 mb-4">
+    <div class="col-md-6">
+        <div class="stat-card">
+            <h5 class="mb-3">Audit Statistics (Today)</h5>
+            <div class="row">
+                <div class="col-4 text-center">
+                    <div class="fs-3 fw-bold">{{ stats.audit.total_actions }}</div>
+                    <div class="text-muted small">Total Actions</div>
+                </div>
+                <div class="col-4 text-center">
+                    <div class="fs-3 fw-bold text-success">{{ stats.audit.success }}</div>
+                    <div class="text-muted small">Successful</div>
+                </div>
+                <div class="col-4 text-center">
+                    <div class="fs-3 fw-bold text-danger">{{ stats.audit.failed }}</div>
+                    <div class="text-muted small">Failed</div>
+                </div>
+            </div>
+            <div class="mt-3">
+                <div class="d-flex justify-content-between mb-1">
+                    <small>Success Rate</small>
+                    <small class="fw-bold">{{ stats.audit.success_rate }}%</small>
+                </div>
+                <div class="progress" style="height: 8px;">
+                    <div class="progress-bar bg-success" style="width: {{ stats.audit.success_rate }}%"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="stat-card">
+            <h5 class="mb-3">Actions by Component</h5>
+            <canvas id="actorChart" height="150"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- Queue Items & Pending Approvals -->
+<div class="row g-3 mb-4">
+    <div class="col-md-6">
+        <div class="table-card">
+            <div class="p-3 border-bottom d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">Recent Queue Items</h5>
+                <a href="/queue" class="btn btn-sm btn-outline-primary">View All</a>
+            </div>
+            <div class="p-3">
+                {% if stats.queue_items %}
+                    {% for item in stats.queue_items[:5] %}
+                    <div class="queue-item">
+                        <div class="d-flex justify-content-between align-items-start">
+                            <div>
+                                <strong class="d-block text-truncate" style="max-width: 300px;">{{ item.name }}</strong>
+                                <small class="text-muted">{{ item.age }}</small>
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                {% else %}
+                    <p class="text-muted text-center mb-0">Queue is empty</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="table-card">
+            <div class="p-3 border-bottom d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">Pending Approvals</h5>
+                <a href="/approvals" class="btn btn-sm btn-outline-warning">Review</a>
+            </div>
+            <div class="p-3">
+                {% if stats.pending_items %}
+                    {% for item in stats.pending_items[:5] %}
+                    <div class="queue-item">
+                        <div class="d-flex justify-content-between align-items-start">
+                            <div>
+                                <strong class="d-block text-truncate" style="max-width: 300px;">{{ item.name }}</strong>
+                                <span class="badge badge-pending">{{ item.type }}</span>
+                                <small class="text-muted ms-2">{{ item.age }}</small>
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                {% else %}
+                    <p class="text-muted text-center mb-0">No pending approvals</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Recent Errors -->
+{% if stats.errors.recent %}
+<div class="table-card mb-4">
+    <div class="p-3 border-bottom d-flex justify-content-between align-items-center">
+        <h5 class="mb-0"><i class="bi bi-exclamation-triangle text-danger"></i> Recent Errors Logs</h5>
+        <a href="/errors" class="btn btn-sm btn-outline-danger">View All</a>
+    </div>
+    <div class="table-responsive">
+        <table class="table table-hover mb-0">
+            <thead>
+                <tr>
+                    <th>Log File</th>
+                    <th>Last Error</th>
+                    <th>Time</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for error in stats.errors.recent[:5] %}
+                <tr>
+                    <td><code>{{ error.file }}</code></td>
+                    <td class="text-truncate" style="max-width: 400px;">{{ error.last_error }}</td>
+                    <td>{{ error.time }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endif %}
+
+<!-- Quick Actions -->
+<div class="table-card">
+    <div class="p-3 border-bottom">
+        <h5 class="mb-0">Quick Actions</h5>
+    </div>
+    <div class="p-3">
+        <div class="row g-2">
+            <div class="col-md-3">
+                <button class="btn btn-outline-primary w-100" onclick="processQueue()">
+                    <i class="bi bi-play-circle"></i> Process Queue
+                </button>
+            </div>
+            <div class="col-md-3">
+                <button class="btn btn-outline-success w-100" onclick="runSkill('linkedin_poster')">
+                    <i class="bi bi-linkedin"></i> Run LinkedIn Poster
+                </button>
+            </div>
+            <div class="col-md-3">
+                <button class="btn btn-outline-info w-100" onclick="runSkill('social_summary')">
+                    <i class="bi bi-chat-dots"></i> Run Social Summary
+                </button>
+            </div>
+            <div class="col-md-3">
+                <button class="btn btn-outline-warning w-100" onclick="runSkill('weekly_audit')">
+                    <i class="bi bi-file-earmark-bar-graph"></i> Generate Weekly Audit
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Result Modal -->
+<div class="modal fade" id="resultModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalTitle">Result</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <pre id="modalContent" class="bg-light p-3 rounded" style="max-height: 400px; overflow-y: auto;"></pre>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+// Actor chart
+const actorData = {{ stats.audit.by_actor | tojson }};
+const actorLabels = Object.keys(actorData);
+const actorValues = Object.values(actorData);
+
+if (actorLabels.length > 0) {
+    new Chart(document.getElementById('actorChart'), {
+        type: 'bar',
+        data: {
+            labels: actorLabels,
+            datasets: [{
+                label: 'Actions',
+                data: actorValues,
+                backgroundColor: 'rgba(79, 70, 229, 0.7)',
+                borderColor: 'rgba(79, 70, 229, 1)',
+                borderWidth: 1
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: { legend: { display: false } },
+            scales: {
+                y: { beginAtZero: true, ticks: { stepSize: 1 } }
+            }
+        }
+    });
+}
+
+// Refresh stats
+function refreshStats() {
+    fetch('/api/stats')
+        .then(r => r.json())
+        .then(data => {
+            document.getElementById('last-updated').textContent = data.last_updated;
+            // Simple page reload for now
+            location.reload();
+        });
+}
+
+// Process queue
+function processQueue() {
+    showModal('Processing Queue...');
+    fetch('/api/process-queue', { method: 'POST' })
+        .then(r => r.json())
+        .then(data => {
+            document.getElementById('modalTitle').textContent = 'Queue Processing Result';
+            document.getElementById('modalContent').textContent = data.stdout || data.stderr || 'Completed';
+        })
+        .catch(err => {
+            document.getElementById('modalTitle').textContent = 'Error';
+            document.getElementById('modalContent').textContent = err.message;
+        });
+}
+
+// Run skill
+function runSkill(skillName) {
+    const names = {
+        'linkedin_poster': 'LinkedIn Poster',
+        'social_summary': 'Social Summary Generator',
+        'weekly_audit': 'Weekly Audit Briefer'
+    };
+    showModal(`Running ${names[skillName]}...`);
+    fetch(`/api/run-skill/${skillName}`, { method: 'POST' })
+        .then(r => r.json())
+        .then(data => {
+            document.getElementById('modalTitle').textContent = `${names[skillName]} Result`;
+            document.getElementById('modalContent').textContent = data.stdout || data.stderr || 'Completed';
+        })
+        .catch(err => {
+            document.getElementById('modalTitle').textContent = 'Error';
+            document.getElementById('modalContent').textContent = err.message;
+        });
+}
+
+function showModal(content) {
+    document.getElementById('modalTitle').textContent = 'Running...';
+    document.getElementById('modalContent').textContent = content;
+    new bootstrap.Modal(document.getElementById('resultModal')).show();
+}
+</script>
+{% endblock %}

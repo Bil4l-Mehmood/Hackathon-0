@@ -1,0 +1,36 @@
+2026-03-17 18:25:01 - ERROR - Browser error (attempt 1/5) - Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.facebook.com/
+Call log:
+  - navigating to "https://www.facebook.com/", waiting until "load"
+
+2026-03-17 18:25:05 - ERROR - Browser error (attempt 1/5) - Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.facebook.com/
+Call log:
+  - navigating to "https://www.facebook.com/", waiting until "load"
+
+2026-03-17 18:25:10 - ERROR - Browser error (attempt 1/5) - Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.facebook.com/
+Call log:
+  - navigating to "https://www.facebook.com/", waiting until "load"
+
+2026-03-17 18:25:14 - ERROR - Browser error (attempt 1/5) - Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.facebook.com/
+Call log:
+  - navigating to "https://www.facebook.com/", waiting until "load"
+
+2026-03-17 18:25:18 - ERROR - Browser error (attempt 1/5) - Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.facebook.com/
+Call log:
+  - navigating to "https://www.facebook.com/", waiting until "load"
+
+2026-03-17 18:25:22 - ERROR - Browser error (attempt 1/5) - Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.facebook.com/
+Call log:
+  - navigating to "https://www.facebook.com/", waiting until "load"
+
+2026-03-17 18:25:26 - ERROR - Browser error (attempt 1/5) - Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.facebook.com/
+Call log:
+  - navigating to "https://www.facebook.com/", waiting until "load"
+
+2026-03-17 18:40:25 - ERROR - Browser error (attempt 1/5) - Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.facebook.com/
+Call log:
+  - navigating to "https://www.facebook.com/", waiting until "load"
+
+2026-03-17 18:40:29 - ERROR - Browser error (attempt 1/5) - Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.facebook.com/
+Call log:
+  - navigating to "https://www.facebook.com/", waiting until "load"
+

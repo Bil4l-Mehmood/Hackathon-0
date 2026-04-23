@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}AI Employee Vault{% endblock %}</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <style>
+        :root {
+            --sidebar-width: 250px;
+            --primary: #4f46e5;
+            --primary-dark: #4338ca;
+        }
+        body {
+            background: #f8fafc;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+        .sidebar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: var(--sidebar-width);
+            height: 100vh;
+            background: linear-gradient(180deg, #1e1b4b 0%, #312e81 100%);
+            color: white;
+            padding: 0;
+            z-index: 1000;
+        }
+        .sidebar-brand {
+            padding: 1.5rem 1rem;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        .sidebar-brand h4 {
+            margin: 0;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+        .sidebar-brand small {
+            opacity: 0.7;
+            font-size: 0.75rem;
+        }
+        .sidebar-nav {
+            padding: 1rem 0;
+        }
+        .sidebar-nav a {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.75rem 1rem;
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .sidebar-nav a:hover, .sidebar-nav a.active {
+            background: rgba(255,255,255,0.1);
+            color: white;
+        }
+        .sidebar-nav a i {
+            width: 20px;
+            text-align: center;
+        }
+        .main-content {
+            margin-left: var(--sidebar-width);
+            padding: 2rem;
+        }
+        .stat-card {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            border: 1px solid #e2e8f0;
+        }
+        .stat-card .stat-value {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        .stat-card .stat-label {
+            color: #64748b;
+            font-size: 0.875rem;
+        }
+        .queue-item {
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 1rem;
+            margin-bottom: 0.75rem;
+        }
+        .queue-item:hover {
+            border-color: var(--primary);
+        }
+        .badge-queue { background: #3b82f6; }
+        .badge-pending { background: #f59e0b; }
+        .badge-approved { background: #10b981; }
+        .badge-rejected { background: #ef4444; }
+        .badge-done { background: #6b7280; }
+        .badge-plan { background: #8b5cf6; }
+        .table-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            border: 1px solid #e2e8f0;
+            overflow: hidden;
+        }
+        .table-card .table {
+            margin-bottom: 0;
+        }
+        .table-card .table thead {
+            background: #f8fafc;
+        }
+        .status-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 0.5rem;
+        }
+        .status-dot.ok { background: #10b981; }
+        .status-dot.error { background: #ef4444; }
+        .status-dot.unknown { background: #f59e0b; }
+        .content-preview {
+            max-height: 100px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .flash-message {
+            position: fixed;
+            top: 1rem;
+            right: 1rem;
+            z-index: 9999;
+            min-width: 300px;
+        }
+        {% block extra_css %}{% endblock %}
+    </style>
+</head>
+<body>
+    <!-- Sidebar -->
+    <nav class="sidebar">
+        <div class="sidebar-brand">
+            <h4><i class="bi bi-robot"></i> AI Employee Vault</h4>
+            <small>Platinum Tier Dashboard</small>
+        </div>
+        <div class="sidebar-nav">
+            <a href="/" class="{% if request.path == '/' %}active{% endif %}">
+                <i class="bi bi-speedometer2"></i> Dashboard
+            </a>
+            <a href="/queue" class="{% if request.path == '/queue' %}active{% endif %}">
+                <i class="bi bi-inbox"></i> Needs Actions
+                {% if stats.queues.needs_actions > 0 %}
+                <span class="badge bg-primary ms-auto">{{ stats.queues.needs_actions }}</span>
+                {% endif %}
+            </a>
+            <a href="/approvals" class="{% if request.path == '/approvals' %}active{% endif %}">
+                <i class="bi bi-check-circle"></i> Approvals
+                {% if stats.queues.pending_approval > 0 %}
+                <span class="badge bg-warning ms-auto">{{ stats.queues.pending_approval }}</span>
+                {% endif %}
+            </a>
+            <a href="/logs" class="{% if request.path == '/logs' %}active{% endif %}">
+                <i class="bi bi-journal-text"></i> Audit Logs
+            </a>
+            <a href="/errors" class="{% if request.path == '/errors' %}active{% endif %}">
+                <i class="bi bi-exclamation-triangle"></i> Errors
+                {% if stats.errors.total > 0 %}
+                <span class="badge bg-danger ms-auto">{{ stats.errors.total }}</span>
+                {% endif %}
+            </a>
+            <a href="/briefings" class="{% if request.path == '/briefings' %}active{% endif %}">
+                <i class="bi bi-file-earmark-bar-graph"></i> CEO Briefings
+            </a>
+            <hr class="mx-3" style="border-color: rgba(255,255,255,0.1);">
+            <small class="px-3 text-uppercase text-muted" style="font-size: 0.65rem;">Platinum AI</small>
+            <a href="/ml" class="{% if request.path == '/ml' %}active{% endif %}">
+                <i class="bi bi-cpu"></i> ML Classifier
+            </a>
+            <a href="/llm" class="{% if request.path == '/llm' %}active{% endif %}">
+                <i class="bi bi-magic"></i> LLM Generator
+            </a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+        <div class="flash-message">
+            {% for category, message in messages %}
+            <div class="alert alert-{{ 'danger' if category == 'error' else category }} alert-dismissible fade show" role="alert">
+                {{ message }}
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+        {% endwith %}
+
+        {% block content %}{% endblock %}
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,1624 @@
+[
+  {
+    "timestamp": "2026-04-05T16:52:45.454395",
+    "action_type": "process",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Needs_Actions",
+    "parameters": {
+      "directory": "Needs_Actions"
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.456780",
+    "action_type": "scan",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Needs_Actions",
+    "parameters": {
+      "file_count": 11
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.459447",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "corrupted_test.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "unknown",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.462285",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "corrupted_test.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260405_165245.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.464928",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "facebook_test_sales_lead.md",
+    "parameters": {
+      "domain": "business",
+      "source": "whatsapp",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.468396",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "facebook_test_sales_lead.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_whatsapp_20260405_165245.md"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.470227",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "FILE_content.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "unknown",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.472751",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "FILE_content.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260405_165245.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.474708",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "FILE_content_metadata.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "facebook",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.477225",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "FILE_content_metadata.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260405_165245.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.489948",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "FILE_TEST_FILE.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "unknown",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.492952",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "FILE_TEST_FILE.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260405_165245.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.495207",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "FILE_TEST_FILE_metadata.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "facebook",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.497709",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "FILE_TEST_FILE_metadata.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260405_165245.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.501200",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "domain": "personal",
+      "source": "gmail",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.504473",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260405_165245.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.507213",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "domain": "personal",
+      "source": "gmail",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.510465",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260405_165245.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.513529",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "poster.md",
+    "parameters": {
+      "domain": "business",
+      "source": "linkedin",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.516556",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "poster.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260405_165245.md"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.519355",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "TEST_FILE.txt",
+    "parameters": {
+      "domain": "personal",
+      "source": "unknown",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.522077",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "TEST_FILE.txt",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260405_165245.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.524835",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "twitter_dm_test_sales.md",
+    "parameters": {
+      "domain": "business",
+      "source": "linkedin",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.527669",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "twitter_dm_test_sales.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260405_165245.md"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.529585",
+    "action_type": "process",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165245",
+    "target": "process",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "items_processed": 11,
+      "personal_count": 8,
+      "business_count": 3,
+      "error_count": 0,
+      "duration_seconds": 0.08
+    }
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.642376",
+    "action_type": "test_process",
+    "actor": "test_skill",
+    "session_id": "test_skill_20260405_165245",
+    "target": "test_target",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:52:45.648380",
+    "action_type": "test_process",
+    "actor": "test_skill",
+    "session_id": "test_skill_20260405_165245",
+    "target": "test_process",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "test_key": "test_value",
+      "duration_seconds": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.362860",
+    "action_type": "process",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Needs_Actions",
+    "parameters": {
+      "directory": "Needs_Actions"
+    },
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.366602",
+    "action_type": "scan",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Needs_Actions",
+    "parameters": {
+      "file_count": 11
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.370135",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "corrupted_test.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "unknown",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.385264",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "corrupted_test.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260405_165328.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.388656",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "facebook_test_sales_lead.md",
+    "parameters": {
+      "domain": "business",
+      "source": "whatsapp",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.392209",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "facebook_test_sales_lead.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_whatsapp_20260405_165328.md"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.394899",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "FILE_content.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "unknown",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.398226",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "FILE_content.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260405_165328.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.400823",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "FILE_content_metadata.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "facebook",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.406095",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "FILE_content_metadata.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260405_165328.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.409123",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "FILE_TEST_FILE.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "unknown",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.412750",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "FILE_TEST_FILE.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260405_165328.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.415507",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "FILE_TEST_FILE_metadata.md",
+    "parameters": {
+      "domain": "personal",
+      "source": "facebook",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.419236",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "FILE_TEST_FILE_metadata.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_facebook_20260405_165328.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.422780",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "domain": "personal",
+      "source": "gmail",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.426344",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "gmail_20260217_140347_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260405_165328.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.430162",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "domain": "personal",
+      "source": "gmail",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.434326",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "gmail_20260224_140414_Bilal_ add Syeda Amna Wasim - .md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_gmail_20260405_165328.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.437496",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "poster.md",
+    "parameters": {
+      "domain": "business",
+      "source": "linkedin",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.441463",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "poster.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260405_165328.md"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.444663",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "TEST_FILE.txt",
+    "parameters": {
+      "domain": "personal",
+      "source": "unknown",
+      "confidence": "low"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.448396",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "TEST_FILE.txt",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Pending_Approval\\personal_unknown_20260405_165328.md"
+    },
+    "approval_status": "pending",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.451900",
+    "action_type": "classify",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "twitter_dm_test_sales.md",
+    "parameters": {
+      "domain": "business",
+      "source": "linkedin",
+      "confidence": "high"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.457387",
+    "action_type": "route",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "twitter_dm_test_sales.md",
+    "parameters": {
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\business_linkedin_20260405_165328.md"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.460465",
+    "action_type": "process",
+    "actor": "cross_domain_integrator",
+    "session_id": "cross_domain_integrator_20260405_165328",
+    "target": "process",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "items_processed": 11,
+      "personal_count": 8,
+      "business_count": 3,
+      "error_count": 0,
+      "duration_seconds": 0.1
+    }
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.667803",
+    "action_type": "test_process",
+    "actor": "test_skill",
+    "session_id": "test_skill_20260405_165328",
+    "target": "test_target",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "in_progress",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T16:53:28.674035",
+    "action_type": "test_process",
+    "actor": "test_skill",
+    "session_id": "test_skill_20260405_165328",
+    "target": "test_process",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "test_key": "test_value",
+      "duration_seconds": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:53:23.625163",
+    "action_type": "multi_platform_publish",
+    "actor": "multi_platform_publisher",
+    "session_id": "multi_platform_publisher_20260405_175323",
+    "target": "linkedin_post_20260227_235744.md",
+    "parameters": {
+      "platforms": [
+        "filename",
+        "linkedin",
+        "twitter",
+        "facebook"
+      ],
+      "dry_run": true
+    },
+    "approval_status": "not_required",
+    "result": "dry_run",
+    "details": {
+      "filename": "linkedin_post_20260227_235744.md",
+      "linkedin": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to LinkedIn: Excited to offer our services for your business needs! DM for more.\n\n  \n\n---\n\n#Business #Services #P..."
+      },
+      "twitter": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would tweet: Excited to offer our services for your business needs! DM for more.\n\n#Business #Services \n\n---..."
+      },
+      "facebook": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to Facebook: Excited to offer our services for your business needs! DM for more.\n\n#Business #Services #Profession..."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:53:23.629053",
+    "action_type": "multi_platform_publish",
+    "actor": "multi_platform_publisher",
+    "session_id": "multi_platform_publisher_20260405_175323",
+    "target": "linkedin_post_20260228_000358.md",
+    "parameters": {
+      "platforms": [
+        "filename",
+        "linkedin",
+        "twitter",
+        "facebook"
+      ],
+      "dry_run": true
+    },
+    "approval_status": "not_required",
+    "result": "dry_run",
+    "details": {
+      "filename": "linkedin_post_20260228_000358.md",
+      "linkedin": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to LinkedIn: Excited to offer our services for your business needs! DM for more.\n\n  \n\n---\n\n#Business #Services #P..."
+      },
+      "twitter": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would tweet: Excited to offer our services for your business needs! DM for more.\n\n#Business #Services \n\n---..."
+      },
+      "facebook": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to Facebook: Excited to offer our services for your business needs! DM for more.\n\n#Business #Services #Profession..."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:53:23.632054",
+    "action_type": "multi_platform_publish",
+    "actor": "multi_platform_publisher",
+    "session_id": "multi_platform_publisher_20260405_175323",
+    "target": "linkedin_post_20260228_001741.md",
+    "parameters": {
+      "platforms": [
+        "filename",
+        "linkedin",
+        "twitter",
+        "facebook"
+      ],
+      "dry_run": true
+    },
+    "approval_status": "not_required",
+    "result": "dry_run",
+    "details": {
+      "filename": "linkedin_post_20260228_001741.md",
+      "linkedin": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to LinkedIn: Excited to offer our services for your business needs! DM for more.\n\n  \n\n---\n\n#Business #Services #P..."
+      },
+      "twitter": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would tweet: Excited to offer our services for your business needs! DM for more.\n\n#Business #Services \n\n---..."
+      },
+      "facebook": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to Facebook: Excited to offer our services for your business needs! DM for more.\n\n#Business #Services #Profession..."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:53:23.634761",
+    "action_type": "multi_platform_publish",
+    "actor": "multi_platform_publisher",
+    "session_id": "multi_platform_publisher_20260405_175323",
+    "target": "personal_facebook_20260311_011047.md",
+    "parameters": {
+      "platforms": [
+        "filename",
+        "linkedin",
+        "twitter",
+        "facebook"
+      ],
+      "dry_run": true
+    },
+    "approval_status": "not_required",
+    "result": "dry_run",
+    "details": {
+      "filename": "personal_facebook_20260311_011047.md",
+      "linkedin": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+      },
+      "twitter": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would tweet: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+      },
+      "facebook": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to Facebook: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:53:23.637421",
+    "action_type": "multi_platform_publish",
+    "actor": "multi_platform_publisher",
+    "session_id": "multi_platform_publisher_20260405_175323",
+    "target": "personal_facebook_20260313_065113.md",
+    "parameters": {
+      "platforms": [
+        "filename",
+        "linkedin",
+        "twitter",
+        "facebook"
+      ],
+      "dry_run": true
+    },
+    "approval_status": "not_required",
+    "result": "dry_run",
+    "details": {
+      "filename": "personal_facebook_20260313_065113.md",
+      "linkedin": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+      },
+      "twitter": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would tweet: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+      },
+      "facebook": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to Facebook: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:53:23.640064",
+    "action_type": "multi_platform_publish",
+    "actor": "multi_platform_publisher",
+    "session_id": "multi_platform_publisher_20260405_175323",
+    "target": "personal_facebook_20260313_070325.md",
+    "parameters": {
+      "platforms": [
+        "filename",
+        "linkedin",
+        "twitter",
+        "facebook"
+      ],
+      "dry_run": true
+    },
+    "approval_status": "not_required",
+    "result": "dry_run",
+    "details": {
+      "filename": "personal_facebook_20260313_070325.md",
+      "linkedin": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+      },
+      "twitter": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would tweet: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+      },
+      "facebook": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to Facebook: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:53:23.647093",
+    "action_type": "multi_platform_publish",
+    "actor": "multi_platform_publisher",
+    "session_id": "multi_platform_publisher_20260405_175323",
+    "target": "personal_facebook_20260313_070426.md",
+    "parameters": {
+      "platforms": [
+        "filename",
+        "linkedin",
+        "twitter",
+        "facebook"
+      ],
+      "dry_run": true
+    },
+    "approval_status": "not_required",
+    "result": "dry_run",
+    "details": {
+      "filename": "personal_facebook_20260313_070426.md",
+      "linkedin": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+      },
+      "twitter": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would tweet: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+      },
+      "facebook": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to Facebook: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:53:23.649993",
+    "action_type": "multi_platform_publish",
+    "actor": "multi_platform_publisher",
+    "session_id": "multi_platform_publisher_20260405_175323",
+    "target": "personal_facebook_20260405_165245.md",
+    "parameters": {
+      "platforms": [
+        "filename",
+        "linkedin",
+        "twitter",
+        "facebook"
+      ],
+      "dry_run": true
+    },
+    "approval_status": "not_required",
+    "result": "dry_run",
+    "details": {
+      "filename": "personal_facebook_20260405_165245.md",
+      "linkedin": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+      },
+      "twitter": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would tweet: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+      },
+      "facebook": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to Facebook: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:53:23.654208",
+    "action_type": "multi_platform_publish",
+    "actor": "multi_platform_publisher",
+    "session_id": "multi_platform_publisher_20260405_175323",
+    "target": "personal_gmail_20260311_011047.md",
+    "parameters": {
+      "platforms": [
+        "filename",
+        "linkedin",
+        "twitter",
+        "facebook"
+      ],
+      "dry_run": true
+    },
+    "approval_status": "not_required",
+    "result": "dry_run",
+    "details": {
+      "filename": "personal_gmail_20260311_011047.md",
+      "linkedin": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+      },
+      "twitter": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would tweet: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+      },
+      "facebook": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to Facebook: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:53:23.657770",
+    "action_type": "multi_platform_publish",
+    "actor": "multi_platform_publisher",
+    "session_id": "multi_platform_publisher_20260405_175323",
+    "target": "personal_gmail_20260313_065113.md",
+    "parameters": {
+      "platforms": [
+        "filename",
+        "linkedin",
+        "twitter",
+        "facebook"
+      ],
+      "dry_run": true
+    },
+    "approval_status": "not_required",
+    "result": "dry_run",
+    "details": {
+      "filename": "personal_gmail_20260313_065113.md",
+      "linkedin": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+      },
+      "twitter": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would tweet: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+      },
+      "facebook": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to Facebook: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:53:23.660802",
+    "action_type": "multi_platform_publish",
+    "actor": "multi_platform_publisher",
+    "session_id": "multi_platform_publisher_20260405_175323",
+    "target": "personal_gmail_20260313_070325.md",
+    "parameters": {
+      "platforms": [
+        "filename",
+        "linkedin",
+        "twitter",
+        "facebook"
+      ],
+      "dry_run": true
+    },
+    "approval_status": "not_required",
+    "result": "dry_run",
+    "details": {
+      "filename": "personal_gmail_20260313_070325.md",
+      "linkedin": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+      },
+      "twitter": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would tweet: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+      },
+      "facebook": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to Facebook: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:53:23.663870",
+    "action_type": "multi_platform_publish",
+    "actor": "multi_platform_publisher",
+    "session_id": "multi_platform_publisher_20260405_175323",
+    "target": "personal_gmail_20260313_070426.md",
+    "parameters": {
+      "platforms": [
+        "filename",
+        "linkedin",
+        "twitter",
+        "facebook"
+      ],
+      "dry_run": true
+    },
+    "approval_status": "not_required",
+    "result": "dry_run",
+    "details": {
+      "filename": "personal_gmail_20260313_070426.md",
+      "linkedin": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+      },
+      "twitter": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would tweet: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+      },
+      "facebook": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to Facebook: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:53:23.667059",
+    "action_type": "multi_platform_publish",
+    "actor": "multi_platform_publisher",
+    "session_id": "multi_platform_publisher_20260405_175323",
+    "target": "personal_gmail_20260405_165245.md",
+    "parameters": {
+      "platforms": [
+        "filename",
+        "linkedin",
+        "twitter",
+        "facebook"
+      ],
+      "dry_run": true
+    },
+    "approval_status": "not_required",
+    "result": "dry_run",
+    "details": {
+      "filename": "personal_gmail_20260405_165245.md",
+      "linkedin": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+      },
+      "twitter": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would tweet: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+      },
+      "facebook": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to Facebook: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:53:23.670278",
+    "action_type": "multi_platform_publish",
+    "actor": "multi_platform_publisher",
+    "session_id": "multi_platform_publisher_20260405_175323",
+    "target": "personal_unknown_20260311_011047.md",
+    "parameters": {
+      "platforms": [
+        "filename",
+        "linkedin",
+        "twitter",
+        "facebook"
+      ],
+      "dry_run": true
+    },
+    "approval_status": "not_required",
+    "result": "dry_run",
+    "details": {
+      "filename": "personal_unknown_20260311_011047.md",
+      "linkedin": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to LinkedIn: Test file drop for processing\n\n---..."
+      },
+      "twitter": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would tweet: Test file drop for processing\n\n---..."
+      },
+      "facebook": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to Facebook: Test file drop for processing\n\n---..."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:53:23.674142",
+    "action_type": "multi_platform_publish",
+    "actor": "multi_platform_publisher",
+    "session_id": "multi_platform_publisher_20260405_175323",
+    "target": "personal_unknown_20260313_065113.md",
+    "parameters": {
+      "platforms": [
+        "filename",
+        "linkedin",
+        "twitter",
+        "facebook"
+      ],
+      "dry_run": true
+    },
+    "approval_status": "not_required",
+    "result": "dry_run",
+    "details": {
+      "filename": "personal_unknown_20260313_065113.md",
+      "linkedin": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to LinkedIn: Test file drop for processing\n\n---..."
+      },
+      "twitter": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would tweet: Test file drop for processing\n\n---..."
+      },
+      "facebook": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to Facebook: Test file drop for processing\n\n---..."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:53:23.679595",
+    "action_type": "multi_platform_publish",
+    "actor": "multi_platform_publisher",
+    "session_id": "multi_platform_publisher_20260405_175323",
+    "target": "personal_unknown_20260313_070325.md",
+    "parameters": {
+      "platforms": [
+        "filename",
+        "linkedin",
+        "twitter",
+        "facebook"
+      ],
+      "dry_run": true
+    },
+    "approval_status": "not_required",
+    "result": "dry_run",
+    "details": {
+      "filename": "personal_unknown_20260313_070325.md",
+      "linkedin": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to LinkedIn: Test file drop for processing\n\n---..."
+      },
+      "twitter": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would tweet: Test file drop for processing\n\n---..."
+      },
+      "facebook": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to Facebook: Test file drop for processing\n\n---..."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:53:23.683699",
+    "action_type": "multi_platform_publish",
+    "actor": "multi_platform_publisher",
+    "session_id": "multi_platform_publisher_20260405_175323",
+    "target": "personal_unknown_20260313_070426.md",
+    "parameters": {
+      "platforms": [
+        "filename",
+        "linkedin",
+        "twitter",
+        "facebook"
+      ],
+      "dry_run": true
+    },
+    "approval_status": "not_required",
+    "result": "dry_run",
+    "details": {
+      "filename": "personal_unknown_20260313_070426.md",
+      "linkedin": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to LinkedIn: Test file drop for processing\n\n---..."
+      },
+      "twitter": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would tweet: Test file drop for processing\n\n---..."
+      },
+      "facebook": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to Facebook: Test file drop for processing\n\n---..."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:53:23.687145",
+    "action_type": "multi_platform_publish",
+    "actor": "multi_platform_publisher",
+    "session_id": "multi_platform_publisher_20260405_175323",
+    "target": "personal_unknown_20260405_165245.md",
+    "parameters": {
+      "platforms": [
+        "filename",
+        "linkedin",
+        "twitter",
+        "facebook"
+      ],
+      "dry_run": true
+    },
+    "approval_status": "not_required",
+    "result": "dry_run",
+    "details": {
+      "filename": "personal_unknown_20260405_165245.md",
+      "linkedin": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to LinkedIn: Test file drop for processing\n\n---..."
+      },
+      "twitter": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would tweet: Test file drop for processing\n\n---..."
+      },
+      "facebook": {
+        "status": "dry_run",
+        "message": "[DRY RUN] Would publish to Facebook: Test file drop for processing\n\n---..."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:55:55.974715",
+    "action_type": "generate_analytics_report",
+    "actor": "predictive_analytics",
+    "session_id": "predictive_analytics_20260405_175554",
+    "target": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Logs\\analytics_report_20260405_175555.json",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "anomalies": 9,
+      "predictions": 1
+    }
+  },
+  {
+    "timestamp": "2026-04-05T17:59:47.267436",
+    "action_type": "create_ab_test",
+    "actor": "ab_testing_framework",
+    "session_id": "ab_testing_framework_20260405_175947",
+    "target": "ab_eb9f05de",
+    "parameters": {
+      "name": "LinkedIn Post Tone",
+      "variants": [
+        "professional",
+        "casual",
+        "formal"
+      ]
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T17:59:47.406990",
+    "action_type": "ab_test_winner",
+    "actor": "ab_testing_framework",
+    "session_id": "ab_testing_framework_20260405_175947",
+    "target": "ab_eb9f05de",
+    "parameters": {
+      "winner": "professional",
+      "avg_score": 84.11,
+      "improvement": "25.4%"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T18:02:16.234370",
+    "action_type": "auto_scaling",
+    "actor": "auto_scaler",
+    "session_id": "auto_scaler_20260405_180215",
+    "target": "pause_non_critical",
+    "parameters": {
+      "changes": 1
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {
+      "action": "pause_non_critical",
+      "timestamp": "2026-04-05T18:02:16.232162",
+      "metrics": {
+        "queue_size": 9,
+        "pending_size": 3,
+        "approved_size": 18,
+        "done_size": 3,
+        "cpu_percent": 20.5,
+        "memory_percent": 91.9,
+        "disk_percent": 94.3,
+        "error_rate": 0.0,
+        "processing_rate_per_hour": 0,
+        "timestamp": "2026-04-05T18:02:16.232096"
+      },
+      "changes": [
+        {
+          "paused_watchers": [
+            "linkedin_watcher",
+            "facebook_watcher",
+            "twitter_watcher"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-04-05T19:47:48.317966",
+    "action_type": "route_action",
+    "actor": "workzone_local",
+    "session_id": "workzone_local_20260405_194748",
+    "target": "Needs_Actions\\test_email.md",
+    "parameters": {
+      "domain": "email",
+      "zone": "cloud",
+      "can_act": true,
+      "reason": "Local can manage drafts",
+      "target_agent": "local",
+      "requires_approval": true,
+      "output_dir": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\email",
+      "timestamp": "2026-04-05T19:47:48.317926"
+    },
+    "approval_status": "not_required",
+    "result": "routed",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T19:47:48.342514",
+    "action_type": "a2a_send",
+    "actor": "a2a_local",
+    "session_id": "a2a_local_20260405_194748",
+    "target": "a2a_local_cloud_20260405_194748_2237",
+    "parameters": {
+      "to": "cloud",
+      "type": "resume"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T19:47:48.356780",
+    "action_type": "claim_item",
+    "actor": "cloud",
+    "session_id": "cloud_20260405_194748",
+    "target": "test_item_2.md",
+    "parameters": {
+      "agent": "cloud",
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\In_Progress_test\\cloud\\test_item_2.md"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T19:47:48.372410",
+    "action_type": "claim_item",
+    "actor": "cloud",
+    "session_id": "cloud_20260405_194748",
+    "target": "test_item.md",
+    "parameters": {
+      "agent": "cloud",
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\In_Progress_test\\cloud\\test_item.md"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T19:49:45.331063",
+    "action_type": "cross_zone_handoff",
+    "actor": "workzone_local",
+    "session_id": "workzone_local_20260405_194945",
+    "target": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Handoffs\\test_handoff_cloud_20260405_194945.json",
+    "parameters": {
+      "source": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Needs_Actions\\test_handoff.md",
+      "target_agent": "cloud",
+      "action": "approve"
+    },
+    "approval_status": "not_required",
+    "result": "created",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T19:49:45.339259",
+    "action_type": "route_action",
+    "actor": "workzone_local",
+    "session_id": "workzone_local_20260405_194945",
+    "target": "Needs_Actions\\test_email.md",
+    "parameters": {
+      "domain": "email",
+      "zone": "cloud",
+      "can_act": true,
+      "reason": "Local can manage drafts",
+      "target_agent": "local",
+      "requires_approval": true,
+      "output_dir": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\Plans\\email",
+      "timestamp": "2026-04-05T19:49:45.339238"
+    },
+    "approval_status": "not_required",
+    "result": "routed",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T19:49:45.346902",
+    "action_type": "a2a_send",
+    "actor": "a2a_cloud",
+    "session_id": "a2a_cloud_20260405_194945",
+    "target": "a2a_cloud_local_20260405_194945_4665",
+    "parameters": {
+      "to": "local",
+      "type": "status_update"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T19:49:45.353359",
+    "action_type": "a2a_acknowledge",
+    "actor": "a2a_local",
+    "session_id": "a2a_local_20260405_194945",
+    "target": "a2a_cloud_local_20260405_194945_4665",
+    "parameters": {},
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T19:49:45.361300",
+    "action_type": "a2a_send",
+    "actor": "a2a_cloud",
+    "session_id": "a2a_cloud_20260405_194945",
+    "target": "a2a_cloud_local_20260405_194945_7747",
+    "parameters": {
+      "to": "local",
+      "type": "draft_ready"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T19:49:45.369547",
+    "action_type": "a2a_send",
+    "actor": "a2a_cloud",
+    "session_id": "a2a_cloud_20260405_194945",
+    "target": "a2a_cloud_local_20260405_194945_0278",
+    "parameters": {
+      "to": "local",
+      "type": "health_alert"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T19:49:47.385696",
+    "action_type": "a2a_send",
+    "actor": "a2a_local",
+    "session_id": "a2a_local_20260405_194947",
+    "target": "a2a_local_cloud_20260405_194947_6382",
+    "parameters": {
+      "to": "cloud",
+      "type": "resume"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T19:49:47.416617",
+    "action_type": "claim_item",
+    "actor": "cloud",
+    "session_id": "cloud_20260405_194947",
+    "target": "test_item_2.md",
+    "parameters": {
+      "agent": "cloud",
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\In_Progress_test\\cloud\\test_item_2.md"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-04-05T19:49:47.447160",
+    "action_type": "claim_item",
+    "actor": "cloud",
+    "session_id": "cloud_20260405_194947",
+    "target": "test_item.md",
+    "parameters": {
+      "agent": "cloud",
+      "destination": "C:\\Users\\LEnovo\\Desktop\\Hackathona 0\\AI_Employee_Vault\\In_Progress_test\\cloud\\test_item.md"
+    },
+    "approval_status": "not_required",
+    "result": "success",
+    "details": {}
+  }
+]

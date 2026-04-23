@@ -1,0 +1,150 @@
+{% extends "base.html" %}
+
+{% block title %}ML Classifier - AI Employee Vault{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2><i class="bi bi-cpu"></i> ML Classifier</h2>
+    <button class="btn btn-primary btn-sm" onclick="retrainModel()">
+        <i class="bi bi-arrow-clockwise"></i> Retrain Model
+    </button>
+</div>
+
+{% if stats.ml_error %}
+<div class="alert alert-danger">{{ stats.ml_error }}</div>
+{% else %}
+
+<!-- Stats -->
+<div class="row g-3 mb-4">
+    <div class="col-md-3">
+        <div class="stat-card text-center">
+            <div class="stat-value text-primary">{{ stats.training_samples }}</div>
+            <div class="stat-label">Training Samples</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stat-card text-center">
+            <div class="stat-value text-success">{{ stats.accuracy or 'N/A' }}</div>
+            <div class="stat-label">Accuracy</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stat-card text-center">
+            <div class="stat-value text-info">{{ stats.classes|length }}</div>
+            <div class="stat-label">Classes</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stat-card text-center">
+            <div class="stat-value text-warning">{{ stats.corrected_samples }}</div>
+            <div class="stat-label">Corrections</div>
+        </div>
+    </div>
+</div>
+
+<!-- Classes -->
+{% if stats.classes %}
+<div class="table-card mb-4">
+    <div class="p-3 border-bottom">
+        <h5 class="mb-0">Trained Classes</h5>
+    </div>
+    <div class="p-3">
+        {% for cls in stats.classes %}
+        <span class="badge bg-primary me-2 mb-2">{{ cls }}</span>
+        {% endfor %}
+    </div>
+</div>
+{% endif %}
+
+<!-- Training Data -->
+{% if training_data %}
+<div class="table-card">
+    <div class="p-3 border-bottom">
+        <h5 class="mb-0">Training Data (Last 20)</h5>
+    </div>
+    <div class="table-responsive">
+        <table class="table table-hover table-sm mb-0">
+            <thead>
+                <tr>
+                    <th>Filename</th>
+                    <th>Label</th>
+                    <th>Domain</th>
+                    <th>Source</th>
+                    <th>Corrected</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for item in training_data %}
+                <tr>
+                    <td><code class="text-truncate d-inline-block" style="max-width: 250px;">{{ item.filename }}</code></td>
+                    <td><span class="badge bg-info">{{ item.label }}</span></td>
+                    <td>{{ item.domain }}</td>
+                    <td>{{ item.source }}</td>
+                    <td>{% if item.corrected %}<span class="badge bg-warning">Yes</span>{% else %}-{% endif %}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% else %}
+<div class="table-card text-center py-5">
+    <i class="bi bi-database text-muted" style="font-size: 4rem;"></i>
+    <h4 class="mt-3">No Training Data</h4>
+    <p class="text-muted">Train the model from existing directories to get started</p>
+    <button class="btn btn-primary" onclick="retrainModel()">
+        <i class="bi bi-play-circle"></i> Train Now
+    </button>
+</div>
+{% endif %}
+
+{% endif %}
+
+<!-- Result Modal -->
+<div class="modal fade" id="resultModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalTitle">Result</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p id="modalContent"></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+function retrainModel() {
+    showModal('Retraining model...');
+    fetch('/api/ml/retrain', { method: 'POST' })
+        .then(r => r.json())
+        .then(data => {
+            if (data.status === 'success') {
+                document.getElementById('modalTitle').textContent = 'Model Retrained';
+                document.getElementById('modalContent').textContent = `Training complete with ${data.samples} samples.`;
+                setTimeout(() => location.reload(), 1500);
+            } else {
+                document.getElementById('modalTitle').textContent = 'Error';
+                document.getElementById('modalContent').textContent = data.message;
+            }
+        })
+        .catch(err => {
+            document.getElementById('modalTitle').textContent = 'Error';
+            document.getElementById('modalContent').textContent = err.message;
+        });
+}
+
+function showModal(content) {
+    document.getElementById('modalTitle').textContent = 'Working...';
+    document.getElementById('modalContent').textContent = content;
+    new bootstrap.Modal(document.getElementById('resultModal')).show();
+}
+</script>
+{% endblock %}

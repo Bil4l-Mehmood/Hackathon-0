@@ -1,0 +1,4 @@
+2026-04-05 16:52:45 - ERROR - Test context - ValueError: Test error for logging
+2026-04-05 16:52:45 - ERROR - Skipping: test_item - RuntimeError: Test error for graceful skip
+2026-04-05 16:53:28 - ERROR - Test context - ValueError: Test error for logging
+2026-04-05 16:53:28 - ERROR - Skipping: test_item - RuntimeError: Test error for graceful skip

@@ -1,0 +1,278 @@
+[
+  {
+    "timestamp": "2026-04-05T17:53:23.689733",
+    "files": 18,
+    "results": {
+      "linkedin_post_20260227_235744.md": {
+        "filename": "linkedin_post_20260227_235744.md",
+        "linkedin": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to LinkedIn: Excited to offer our services for your business needs! DM for more.\n\n  \n\n---\n\n#Business #Services #P..."
+        },
+        "twitter": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would tweet: Excited to offer our services for your business needs! DM for more.\n\n#Business #Services \n\n---..."
+        },
+        "facebook": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to Facebook: Excited to offer our services for your business needs! DM for more.\n\n#Business #Services #Profession..."
+        }
+      },
+      "linkedin_post_20260228_000358.md": {
+        "filename": "linkedin_post_20260228_000358.md",
+        "linkedin": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to LinkedIn: Excited to offer our services for your business needs! DM for more.\n\n  \n\n---\n\n#Business #Services #P..."
+        },
+        "twitter": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would tweet: Excited to offer our services for your business needs! DM for more.\n\n#Business #Services \n\n---..."
+        },
+        "facebook": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to Facebook: Excited to offer our services for your business needs! DM for more.\n\n#Business #Services #Profession..."
+        }
+      },
+      "linkedin_post_20260228_001741.md": {
+        "filename": "linkedin_post_20260228_001741.md",
+        "linkedin": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to LinkedIn: Excited to offer our services for your business needs! DM for more.\n\n  \n\n---\n\n#Business #Services #P..."
+        },
+        "twitter": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would tweet: Excited to offer our services for your business needs! DM for more.\n\n#Business #Services \n\n---..."
+        },
+        "facebook": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to Facebook: Excited to offer our services for your business needs! DM for more.\n\n#Business #Services #Profession..."
+        }
+      },
+      "personal_facebook_20260311_011047.md": {
+        "filename": "personal_facebook_20260311_011047.md",
+        "linkedin": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+        },
+        "twitter": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would tweet: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+        },
+        "facebook": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to Facebook: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+        }
+      },
+      "personal_facebook_20260313_065113.md": {
+        "filename": "personal_facebook_20260313_065113.md",
+        "linkedin": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+        },
+        "twitter": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would tweet: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+        },
+        "facebook": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to Facebook: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+        }
+      },
+      "personal_facebook_20260313_070325.md": {
+        "filename": "personal_facebook_20260313_070325.md",
+        "linkedin": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+        },
+        "twitter": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would tweet: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+        },
+        "facebook": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to Facebook: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+        }
+      },
+      "personal_facebook_20260313_070426.md": {
+        "filename": "personal_facebook_20260313_070426.md",
+        "linkedin": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+        },
+        "twitter": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would tweet: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+        },
+        "facebook": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to Facebook: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+        }
+      },
+      "personal_facebook_20260405_165245.md": {
+        "filename": "personal_facebook_20260405_165245.md",
+        "linkedin": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+        },
+        "twitter": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would tweet: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+        },
+        "facebook": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to Facebook: ---\ntype: file_drop\noriginal_name: TEST_FILE.md\nsize: 412\nstatus: pending\n---\n# Metadata for TEST_FI..."
+        }
+      },
+      "personal_gmail_20260311_011047.md": {
+        "filename": "personal_gmail_20260311_011047.md",
+        "linkedin": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+        },
+        "twitter": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would tweet: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+        },
+        "facebook": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to Facebook: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+        }
+      },
+      "personal_gmail_20260313_065113.md": {
+        "filename": "personal_gmail_20260313_065113.md",
+        "linkedin": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+        },
+        "twitter": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would tweet: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+        },
+        "facebook": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to Facebook: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+        }
+      },
+      "personal_gmail_20260313_070325.md": {
+        "filename": "personal_gmail_20260313_070325.md",
+        "linkedin": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+        },
+        "twitter": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would tweet: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+        },
+        "facebook": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to Facebook: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+        }
+      },
+      "personal_gmail_20260313_070426.md": {
+        "filename": "personal_gmail_20260313_070426.md",
+        "linkedin": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+        },
+        "twitter": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would tweet: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+        },
+        "facebook": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to Facebook: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+        }
+      },
+      "personal_gmail_20260405_165245.md": {
+        "filename": "personal_gmail_20260405_165245.md",
+        "linkedin": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to LinkedIn: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+        },
+        "twitter": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would tweet: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+        },
+        "facebook": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to Facebook: ---\ntype: email\nfrom: LinkedIn <messages-noreply@linkedin.com>\nsubject: Bilal, add Syeda Amna Wasim ..."
+        }
+      },
+      "personal_unknown_20260311_011047.md": {
+        "filename": "personal_unknown_20260311_011047.md",
+        "linkedin": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to LinkedIn: Test file drop for processing\n\n---..."
+        },
+        "twitter": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would tweet: Test file drop for processing\n\n---..."
+        },
+        "facebook": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to Facebook: Test file drop for processing\n\n---..."
+        }
+      },
+      "personal_unknown_20260313_065113.md": {
+        "filename": "personal_unknown_20260313_065113.md",
+        "linkedin": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to LinkedIn: Test file drop for processing\n\n---..."
+        },
+        "twitter": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would tweet: Test file drop for processing\n\n---..."
+        },
+        "facebook": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to Facebook: Test file drop for processing\n\n---..."
+        }
+      },
+      "personal_unknown_20260313_070325.md": {
+        "filename": "personal_unknown_20260313_070325.md",
+        "linkedin": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to LinkedIn: Test file drop for processing\n\n---..."
+        },
+        "twitter": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would tweet: Test file drop for processing\n\n---..."
+        },
+        "facebook": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to Facebook: Test file drop for processing\n\n---..."
+        }
+      },
+      "personal_unknown_20260313_070426.md": {
+        "filename": "personal_unknown_20260313_070426.md",
+        "linkedin": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to LinkedIn: Test file drop for processing\n\n---..."
+        },
+        "twitter": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would tweet: Test file drop for processing\n\n---..."
+        },
+        "facebook": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to Facebook: Test file drop for processing\n\n---..."
+        }
+      },
+      "personal_unknown_20260405_165245.md": {
+        "filename": "personal_unknown_20260405_165245.md",
+        "linkedin": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to LinkedIn: Test file drop for processing\n\n---..."
+        },
+        "twitter": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would tweet: Test file drop for processing\n\n---..."
+        },
+        "facebook": {
+          "status": "dry_run",
+          "message": "[DRY RUN] Would publish to Facebook: Test file drop for processing\n\n---..."
+        }
+      }
+    }
+  }
+]

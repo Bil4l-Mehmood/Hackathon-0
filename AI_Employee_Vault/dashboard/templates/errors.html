@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block title %}Errors - AI Employee Vault{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2><i class="bi bi-exclamation-triangle"></i> Error Reports</h2>
+    <span class="text-muted">{{ error_files|length }} error files</span>
+</div>
+
+{% if error_files %}
+<div class="row">
+    {% for error in error_files %}
+    <div class="col-12 mb-3">
+        <div class="table-card">
+            <div class="p-3 border-bottom">
+                <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                        <h5 class="mb-1">{{ error.name }}</h5>
+                        <span class="badge bg-danger">{{ error.component }}</span>
+                        <span class="badge bg-warning ms-1">{{ error.error_type }}</span>
+                        <small class="text-muted ms-2">{{ error.timestamp }}</small>
+                    </div>
+                </div>
+            </div>
+            <div class="p-3">
+                <details>
+                    <summary class="cursor-pointer">View Full Error Details</summary>
+                    <pre class="bg-light p-3 mt-2 rounded" style="max-height: 400px; overflow-y: auto; font-size: 0.85rem;">{{ error.content }}</pre>
+                </details>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% else %}
+<div class="table-card text-center py-5">
+    <i class="bi bi-check-circle text-success" style="font-size: 4rem;"></i>
+    <h4 class="mt-3">No Errors Recorded</h4>
+    <p class="text-muted">Everything is running smoothly!</p>
+</div>
+{% endif %}
+{% endblock %}

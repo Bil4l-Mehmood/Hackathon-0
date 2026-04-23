@@ -1,0 +1,14 @@
+{
+  "created": "2026-04-05T17:38:20.077294",
+  "last_trained": "2026-04-05T17:38:20.128502",
+  "training_samples": 11,
+  "classes": [
+    "personal_gmail",
+    "business_linkedin",
+    "personal_facebook",
+    "business_whatsapp",
+    "business_gmail",
+    "personal_unknown"
+  ],
+  "accuracy": 0.909
+}
